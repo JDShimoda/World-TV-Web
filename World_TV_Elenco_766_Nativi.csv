@@ -1,0 +1,767 @@
+﻿ID;Canale;Paese;Codice paese;Continente (fonte);Lingua;Categoria;Tipo;Android 3.6.4;Desktop 2.4.25;Accesso dichiarato;URL HLS (origine);Verifica storica dichiarata;Prova storica dichiarata;Dettaglio fonte
+af-rta;RTA National;Afghanistan;AF;;Dari;general;hls;Sì;Sì;free;https://rta-tv.akamaized.net/live/SD/RTA-1/RTA/RTA-1.m3u8;;;Diretta nel lettore nativo.
+af-tamadon;Tamadon TV;Afghanistan;AF;;Dari;general;hls;Sì;Sì;free;https://hlst.tamadon.live/hls/stream.m3u8;;;Diretta nel lettore nativo.
+world_al_cfbb101714e02b;A2 CNN;Albania;AL;Europa;Albanese;news;hls;No;Sì;free;https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8;;;Diretta HLS pubblica · a2news.com
+wt353-al-albkanale-music-tv;AlbKanale Music TV;Albania;AL;;Albanese;music;hls;Sì;Sì;free;https://albportal.net/albkanalemusic.m3u8;;;Diretta nel lettore nativo.
+world_al_fe9095463df612;CNA;Albania;AL;Europa;Albanese;news;hls;No;Sì;free;https://live1.mediadesk.al/cnatvlive.m3u8;;;Diretta HLS pubblica · cna.al
+wt353-al-fieri-tv;Fieri Tv;Albania;AL;;Albanese;general;hls;Sì;Sì;free;https://live.fieritv.com/hls/fieritv/index.m3u8;;;Diretta nel lettore nativo.
+al-news24;News 24;Albania;AL;;Albanese;news;hls;Sì;Sì;free;https://tv.balkanweb.com/news24/livestream/playlist.m3u8;;;Diretta nel lettore nativo.
+world_al_ec3e488bca491a;ntv;Albania;AL;Europa;Albanese;news;hls;No;Sì;free;https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8;;;Diretta HLS pubblica · ntv.al
+world_al_29132ce1b445f4;Ora News;Albania;AL;Europa;Albanese;news;hls;No;Sì;free;https://live1.mediadesk.al/oranews.m3u8;;;Diretta HLS pubblica · oranews.tv
+wt353-al-tv-johaniter;TV Johaniter;Albania;AL;;Albanese;general;hls;Sì;Sì;free;https://protokolldns.xyz/johaniterweb44547dsd/index.m3u8;;;Diretta nel lettore nativo.
+wt355-dz-al24-news;AL24 News;Algeria;DZ;;Arabo;news;hls;Sì;Sì;free;https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/playlist.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+wt355-ad-andorra-televisio-atv;Andorra Televisió (ATV);Andorra;AD;;Catalano;general;hls;Sì;Sì;free;https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8?t=;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_ad_2ade0579adca25;Andorra TV;Andorra;AD;Europa;Catalano;general;hls;No;Sì;free;https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8;;;Diretta HLS pubblica · andorradifusio.ad
+wt355-ao-kk-tv;KK TV;Angola;AO;;Portoghese;faith;hls;Sì;Sì;free;https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_ao_5f4793dc240e56;TV Zimbo;Angola;AO;Africa;Portoghese;general;hls;No;Sì;free;https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8;;;Diretta HLS pubblica · tvzimbo.ao
+wt353-ag-pointe-tv;Pointe TV;Antigua e Barbuda;AG;;Inglese;general;hls;Sì;Sì;free;https://tv.pointville.ag/hls/mystream.m3u8;;;Diretta nel lettore nativo.
+sa-al-arabiya;Al Arabiya · العربية;Arabia Saudita;SA;;Arabo;news;hls;Sì;Sì;free;https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8;;;Diretta nel lettore nativo.
+world_sa_9b34e432f11b25;Al Ekhbariya;Arabia Saudita;SA;Asia;Arabo;news;hls;No;Sì;free;https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8;;;Diretta HLS pubblica · alekhbariya.net
+world_sa_939a8a874afd54;Al Hadath;Arabia Saudita;SA;Asia;Arabo;news;hls;No;Sì;free;https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8;;;Diretta HLS pubblica · alhadath.net
+world_sa_0946dd7cc0cb38;Asharq Discovery;Arabia Saudita;SA;Asia;Arabo;culture;hls;No;Sì;free;https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8;;;Diretta HLS pubblica · asharqdiscovery.com
+wt353-sa-asharq-news;Asharq News;Arabia Saudita;SA;;Arabo;economy;hls;Sì;Sì;free;https://live-news.asharq.com/asharq.m3u8;;;Diretta nel lettore nativo.
+world_sa_562964e3cdb21a;Saudi Thaqafiya TV;Arabia Saudita;SA;Asia;Arabo;culture;hls;No;Sì;free;https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8;;;Diretta HLS pubblica · thaqafiyatv.sa
+world_ar_8f6e02cdb0135c;Catamarca TV;Argentina;AR;Sud America;Spagnolo;culture;hls;No;Sì;free;https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=;;;Diretta HLS pubblica · catamarcartv.com
+world_ar_7f17ab641be8f9;Chacra TV;Argentina;AR;Sud America;Spagnolo;culture;hls;No;Sì;free;https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8;;;Diretta HLS pubblica · chacratv.com
+world_ar_490783e70f33b4;Itel TV Canal 2;Argentina;AR;Sud America;Spagnolo;general;hls;No;Sì;free;https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8;;;Diretta HLS pubblica · iteltv.com.ar
+wt353-ar-mercurio-noticias;Mercurio Noticias;Argentina;AR;;Spagnolo;news;hls;Sì;Sì;free;https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8;;;Diretta nel lettore nativo.
+world_am_aec7e34c1d1ee8;Armenia 1;Armenia;AM;Asia;Armeno;general;hls;No;Sì;free;https://dash2.antik.sk/live/test_armenia/playlist.m3u8;;;Diretta HLS pubblica · 1tv.am
+world_am_674dec4cd1db16;Armenia 2;Armenia;AM;Asia;Armeno;general;hls;No;Sì;free;https://amtv.tulixcdn.com/amtv3/am3abr/index.m3u8;;;Diretta HLS pubblica · tv.am
+world_am_02add33552efab;First Channel News;Armenia;AM;Asia;Armeno;news;hls;No;Sì;free;https://amtvusdvr.tulix.tv/am3abr/index.m3u8;;;Diretta HLS pubblica · 1lurer.am
+wt353-aw-aruba-tv;Aruba.TV;Aruba;AW;;Inglese;culture;hls;Sì;Sì;free;https://cdn01.setar.aw/Canal49/canal49/playlist.m3u8;;;Diretta nel lettore nativo.
+world_au_367e9cc4871e2a;ABC Entertains;Australia;AU;Oceania;Inglese;education;hls;No;Sì;free;https://c.mjh.nz/abc-me.m3u8;;;Diretta HLS pubblica · iview.abc.net.au
+world_au_811111652a6fcf;ABC News;Australia;AU;Oceania;Inglese;news;hls;No;Sì;free;https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8;;;Diretta HLS pubblica · abc.net.au
+abcau;ABC News Australia;Australia;AU;Oceania;Inglese;news;hls;Sì;Sì;free;https://abc-news-dmd-streams-1.akamaized.net/out/v1/abc83881886746b0802dc3e7ca2bc792/index.m3u8;manifest+video-segment;;Canale d’informazione della TV pubblica australiana.
+au-ausbiz;ausbiz;Australia;AU;;Inglese;economy;hls;Sì;Sì;free;https://amg00695-amg00695c1-amgplt0959.playout.now3.amagi.tv/playlist.m3u8;;;TV australiana di mercati, finanza ed economia. Informazione live e repliche secondo il palinsesto.
+au-c31;C31 Melbourne & Geelong;Australia;AU;;Inglese;general;hls;Sì;Sì;free;https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8;;;Televisione locale di Melbourne e Geelong, con programmi di comunità e cultura australiana.
+au-c44;C44 Adelaide;Australia;AU;;Inglese;regional;hls;Sì;Sì;free;https://d1k6kax80wecy5.cloudfront.net/WFqZJc/index.m3u8;;;Televisione comunitaria di Adelaide con cultura, musica, informazione e programmi locali.
+au-ticker;Ticker News;Australia;AU;;Inglese;news;hls;Sì;Sì;free;https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8;;;Notizie internazionali, economia e tecnologia da un’emittente australiana.
+world_at_4917602293efb7;Antenne Kaernten;Austria;AT;Europa;Tedesco;music;hls;No;Sì;free;https://60efd7a2b4d02.streamlock.net/a_kaernten/ngrp:livestream_all/playlist.m3u8;;;Diretta HLS pubblica · kaernten.antenne.at
+world_at_d214e425ec5300;Antenne Steiermark;Austria;AT;Europa;Tedesco;music;hls;No;Sì;free;https://60efd7a2b4d02.streamlock.net/a_steiermark/ngrp:livestream_all/playlist.m3u8;;;Diretta HLS pubblica · steiermark.antenne.at
+at-oe24tv;oe24.TV;Austria;AT;Europa;Tedesco;news;hls;Sì;Sì;free;https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8;;Manifest e segmento HTTPS, 3 fotogrammi decodificati;Diretta nel lettore nativo.
+world_at_d2eee13d0a1db3;Okto;Austria;AT;Europa;Tedesco;general;hls;No;Sì;free;https://cdn3.wowza.com/1/MHFtazJReW5rOFhP/N2NWNDZ2/hls/live/playlist.m3u8;;;Diretta HLS pubblica · okto.tv
+world_at_c3e7c48ab75dd1;ORF III;Austria;AT;Europa;Tedesco;culture;hls;No;Sì;free;https://orf3.mdn.ors.at/orf/orf3/qxa/manifest.m3u8;;;Diretta HLS pubblica · tv.orf.at
+world_at_6ba9cf267fbfbe;Schladming-Dachstein TV;Austria;AT;Europa;Tedesco;culture;hls;No;Sì;free;https://m317.video-stream-hosting.de/gzSoftware-live/_definst_/smil:livestream.smil/playlist.m3u8;;;Diretta HLS pubblica · schladming-dachstein.at
+world_az_fe96fdd8831172;ARB 24;Azerbaigian;AZ;Asia;Azerbaigiano;news;hls;No;Sì;free;https://operativmm.az/tvs/arb24/stream/index.m3u8;;;Diretta HLS pubblica · arb24.az
+world_az_fbc83706263777;Ayaz TV;Azerbaigian;AZ;Asia;Azerbaigiano;general;hls;No;Sì;free;https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8;;;Diretta HLS pubblica · ayaztv.com
+wt355-az-aztv1;AZTV1;Azerbaigian;AZ;;Azero;general;hls;Sì;Sì;free;https://str.yodacdn.net/azertv/index.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_az_bd5bd46e426108;Baku.TV;Azerbaigian;AZ;Asia;Azerbaigiano;news;hls;No;Sì;free;https://rtmp.baku.tv/hls/bakutv_1080p.m3u8;;;Diretta HLS pubblica · baku.tv
+world_bs_454d59138c8758;Island Luck TV;Bahamas;BS;Nord America;Inglese;entertainment;hls;No;Sì;free;https://cdn3.wowza.com/5/dFA0TmRpeFdNVXhT/NetUp/ILTV.stream/playlist.m3u8;;;Diretta HLS pubblica · iltvstudios.com
+world_bs_2b36b1f3a0a450;ZNS-TV;Bahamas;BS;Nord America;Inglese;general;hls;No;Sì;free;https://zns-edge1.streamcomedia.cloud/znstv13/zns1080p_stream/playlist.m3u8;;;Diretta HLS pubblica · znsbahamas.com
+world_bd_88921fc70d382f;Ananda TV;Bangladesh;BD;Asia;Bengalese;entertainment;hls;No;Sì;free;https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8;;;Diretta HLS pubblica · anandatv.tv
+bd-boishakhi;Boishakhi TV;Bangladesh;BD;;Bengalese;general;hls;Sì;Sì;free;https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8;;;Diretta nel lettore nativo.
+world_bd_fb035d2f2ec294;Channel S;Bangladesh;BD;Asia;Bengalese;culture;hls;No;Sì;free;https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8;;;Diretta HLS pubblica · channels.com.bd
+wt355-bb-cbc-tv-8;CBC TV 8;Barbados;BB;;Inglese;general;hls;Sì;Sì;free;https://1740288887.rsc.cdn77.org/1740288887/index.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_be_6de9469ad70676;ACTV;Belgio;BE;Europa;Francese;general;hls;No;Sì;free;https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8;;;Diretta HLS pubblica · antennecentre.tv
+wt353-be-bam-tv;BAM-TV;Belgio;BE;;Francese;culture;hls;Sì;Sì;free;https://bamlive.tv/hls/bamtv.m3u8;;;Diretta nel lettore nativo.
+be-notele;notélé;Belgio;BE;;Francese;regional;hls;Sì;Sì;free;https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8;;;Diretta nel lettore nativo.
+world_be_042c2a48e1430d;Sterk TV;Belgio;BE;Europa;Curdo;news;hls;No;Sì;free;https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8;;;Diretta HLS pubblica · sterktv1.net
+wt353-bz-guadalupe-media;Guadalupe Media;Belize;BZ;;Inglese;faith;hls;Sì;Sì;free;https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8;;;Diretta nel lettore nativo.
+world_bj_70230f63bfacb9;Benin TV Junior;Benin;BJ;Africa;Francese;kids;hls;No;Sì;free;https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8;;;Diretta HLS pubblica · srtb.bj
+world_bj_9e612a25326e3d;Benin Web TV;Benin;BJ;Africa;Francese;news;hls;No;Sì;free;https://stream.beninwebtv.bj/2/live/stream.m3u8;;;Diretta HLS pubblica · beninwebtv.com
+world_bj_c2367f6f72d22d;Daabaaru TV;Benin;BJ;Africa;Francese;general;hls;No;Sì;free;https://tv.daabaaru.bj/hls/live.m3u8;;;Diretta HLS pubblica · daabaaru.bj
+world_bj_a08e7290070c78;Digital Channel;Benin;BJ;Africa;Francese;general;hls;No;Sì;free;https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8;;;Diretta HLS pubblica · digitalchannel.bj
+wt353-bj-icone-tv;ICONE TV;Benin;BJ;;Francese;news;hls;Sì;Sì;free;https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8;;;Diretta nel lettore nativo.
+world_bj_46d7a8a73b7aa6;Le Nouveau Manager TV;Benin;BJ;Africa;Francese;economy;hls;No;Sì;free;https://lnmlive.com/live/lnmtv.m3u8;;;Diretta HLS pubblica · lenouveaumanager.info
+bj-tvc;TVC Bénin;Benin;BJ;Africa;Francese;general;hls;Sì;Sì;free;https://live.tvcbenin.com/direct/729c37a1d3319ee21991227b1f84c687.sdp/playlist.m3u8;publisher-native-decoded-3.3;;Diretta nel lettore nativo.
+wt355-by-perviy-informationniy;Perviy Informationniy;Bielorussia;BY;;Russo;news;hls;Sì;Sì;free;https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+wt354-mm-mahar-bawdi;Mahar Bawdi;Birmania;MM;;Birmano;culture;hls;Sì;Sì;free;https://live.pyoneplay.com/live/01m2tfrqkdceydf6g6f48pdrmn/index.m3u8;;;Lettore nativo
+world_mm_6c18c15785bb39;MRTV Entertainment;Birmania;MM;Asia;Birmano;entertainment;hls;No;Sì;free;https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8;;;Diretta HLS pubblica · mrtv.gov.mm
+world_mm_3bbf12f8735cf0;MRTV NRC;Birmania;MM;Asia;Birmano;culture;hls;No;Sì;free;https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8;;;Diretta HLS pubblica · mrtv.gov.mm
+world_bo_b1018208bf51c4;Cinerama Television;Bolivia;BO;Sud America;Spagnolo;entertainment;hls;No;Sì;free;https://tv.cineramatvbo.com/hls/stream.m3u8;;;Diretta HLS pubblica · cineramatvbo.com
+wt353-bo-ctv;CTV;Bolivia;BO;;Spagnolo;general;hls;Sì;Sì;free;https://streaming.ctvbolivia.com/app/ctv/ts:master.m3u8;;;Diretta nel lettore nativo.
+world_bo_0ef48f28e12d58;DT Play;Bolivia;BO;Sud America;Spagnolo;sports;hls;No;Sì;free;https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8;;;Diretta HLS pubblica · deportetotal.com.bo
+wt353-bo-imperial-tv;Imperial TV;Bolivia;BO;;Spagnolo;general;hls;Sì;Sì;free;https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8;;;Diretta nel lettore nativo.
+world_bo_24847ff219ba8d;UMSA TVU Internacional;Bolivia;BO;Sud America;Spagnolo;education;hls;No;Sì;free;https://edge.enhdtv.com/8026/index.m3u8;;;Diretta HLS pubblica · tvu.umsa.bo
+world_bo_b8e033c64cfb8e;UMSA TVU LP;Bolivia;BO;Sud America;Spagnolo;news;hls;No;Sì;free;https://edge.enhdtv.com/8190/index.m3u8;;;Diretta HLS pubblica · tvu.umsa.bo
+ba-rtv-zenica;RTV Zenica;Bosnia ed Erzegovina;BA;;Bosniaco;regional;hls;Sì;Sì;free;https://stream.rtvze.ba/live/123/123.m3u8;;;Diretta nel lettore nativo.
+world_ba_432e6a5a1a8ee7;Televizija 5;Bosnia ed Erzegovina;BA;Europa;Bosniaco;general;hls;No;Sì;free;https://balkanmedia.dynu.net/hls/tv5web.m3u8;;;Diretta HLS pubblica · televizija5.ba
+world_br_69c4de016532f3;Adesso TV;Brasile;BR;Sud America;Portoghese;general;hls;No;Sì;free;https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8;;;Diretta HLS pubblica · adessotv.com.br
+world_br_e24833d1e5c2ca;Araruna TV;Brasile;BR;Sud America;Portoghese;general;hls;No;Sì;free;https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8;;;Diretta HLS pubblica · ararunatv.com
+world_br_cb6ee0591f6365;Aratu On;Brasile;BR;Sud America;Portoghese;news;hls;No;Sì;free;https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8;;;Diretta HLS pubblica · aratuon.com.br
+world_br_4515cc4ebd9f0e;Canal 38;Brasile;BR;Sud America;Portoghese;news;hls;No;Sì;free;https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8;;;Diretta HLS pubblica · canal38.com.br
+br-canal-educacao;Canal Educação;Brasile;BR;;Portoghese;education;hls;Sì;Sì;Non indicato;https://canaleducacao-stream.ebc.com.br/index.m3u8;;;
+world_br_a401dbaec51188;Canal FDR;Brasile;BR;Sud America;Portoghese;general;hls;No;Sì;free;https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8;;;Diretta HLS pubblica · fdr.org.br
+canalgov;Canal Gov;Brasile;BR;Sud America;Portoghese;government;hls;Sì;Sì;free;https://canalgov-stream.ebc.com.br/index.m3u8;manifest+video-segment;;Informazione e dirette pubbliche brasiliane della EBC.
+br-canaluol;Canal UOL;Brasile;BR;Sud America;Portoghese;news;hls;Sì;Sì;free;https://video24.mais.uol.com.br/live/6146.m3u8;;"Flusso nel dominio del broadcaster; 12 fotogrammi decodificati";Diretta nel lettore nativo.
+world_br_fa3a6ce5a8b9b6;Chroma TV;Brasile;BR;Sud America;Portoghese;entertainment;hls;No;Sì;free;https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8;;;Diretta HLS pubblica · chromatv.com.br
+world_br_08cd9adbe3de5c;CINDIE TV;Brasile;BR;Sud America;Inglese;entertainment;hls;No;Sì;free;https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8;;;Diretta HLS pubblica · cindie.com
+world_br_c0dda2b9caf8bc;ConecTV Brasil;Brasile;BR;Sud America;Portoghese;general;hls;No;Sì;free;https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8;;;Diretta HLS pubblica · conectvbrasil.site
+world_br_3289b448c0a047;Demais TV;Brasile;BR;Sud America;Portoghese;general;hls;No;Sì;free;https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8;;;Diretta HLS pubblica · demaistv.com.br
+world_br_4608f1f0ade650;Elemental Channel;Brasile;BR;Sud America;Portoghese;entertainment;hls;No;Sì;free;https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8;;;Diretta HLS pubblica · elementalchannel.com.br
+world_br_cf274ca8e827f9;ElyTV;Brasile;BR;Sud America;Portoghese;entertainment;hls;No;Sì;free;https://stmv1.srvsite.com/ely/ely/playlist.m3u8;;;Diretta HLS pubblica · elementalchannel.com.br
+world_br_1c2a06dd62d86a;EUTV;Brasile;BR;Sud America;Portoghese;general;hls;No;Sì;free;https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8;;;Diretta HLS pubblica · eutv.com.br
+world_br_7a94a53778ef5f;Fala Litoral;Brasile;BR;Sud America;Portoghese;general;hls;No;Sì;free;https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8;;;Diretta HLS pubblica · portalfalalitoral.com.br
+world_br_d785d724c58c35;J3NEWS TV;Brasile;BR;Sud America;Portoghese;news;hls;No;Sì;free;https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8;;;Diretta HLS pubblica · tvterceiravia.com.br
+world_br_ed90f37bbf7cf1;KpopTV Play;Brasile;BR;Sud America;Coreano;music;hls;No;Sì;free;https://live.kpoptv.top/cdn/index.m3u8;;;Diretta HLS pubblica · kpoptv.live
+world_br_73fef604637e4b;L!ke;Brasile;BR;Sud America;Portoghese;general;hls;No;Sì;free;https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8;;;Diretta HLS pubblica · canallike.com.br
+world_br_6bded643f26a76;Lamore Rock Show WebTV;Brasile;BR;Sud America;Portoghese;music;hls;No;Sì;free;https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8;;;Diretta HLS pubblica · lamorerockshowwebtv.com.br
+world_br_2604edc1054dbc;MyTime Movie Network;Brasile;BR;Sud America;Portoghese;entertainment;hls;No;Sì;free;https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8;;;Diretta HLS pubblica · mytimemovienetwork.com
+world_br_05d235ef839e36;NickOnline;Brasile;BR;Sud America;Portoghese;kids;hls;No;Sì;free;https://x1colegal.com/hls/stream.m3u8;;;Diretta HLS pubblica · x1colegal.com
+world_br_d2f2caef5ec2ef;NTV;Brasile;BR;Sud America;Portoghese;general;hls;No;Sì;free;https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8;;;Diretta HLS pubblica · ntv.tv.br
+world_br_82f061271082ba;O Dia TV;Brasile;BR;Sud America;Portoghese;general;hls;No;Sì;free;https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8;;;Diretta HLS pubblica · portalodia.com
+world_br_641e46bfc022d9;Plena TV;Brasile;BR;Sud America;Portoghese;news;hls;No;Sì;free;https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8;;;Diretta HLS pubblica · folha1.com.br
+world_br_a6861e9105fda2;Rede Brasil;Brasile;BR;Sud America;Portoghese;general;hls;No;Sì;free;https://redebrasil.nuvemplay.live/hls/stream.m3u8;;;Diretta HLS pubblica · rbtv.com.br
+world_br_7fd32f61bf917d;Rede Minas;Brasile;BR;Sud America;Portoghese;education;hls;No;Sì;free;https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8;;;Diretta HLS pubblica · redeminas.tv
+world_br_ba51db9a2319bc;STZ TV;Brasile;BR;Sud America;Portoghese;news;hls;No;Sì;free;https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8;;;Diretta HLS pubblica · stztv.org.br
+world_br_e27ed2fb76ea54;Times Brasil;Brasile;BR;Sud America;Portoghese;news;hls;No;Sì;free;https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8;;;Diretta HLS pubblica · timesbrasil.com.br
+tvbrasil;TV Brasil;Brasile;BR;Sud America;Portoghese;general;hls;Sì;Sì;free;https://tvbrasil-stream.ebc.com.br/index.m3u8;manifest+video-segment;;Emittente pubblica nazionale della EBC.
+world_br_e404f4400ebfcc;TV Brusque;Brasile;BR;Sud America;Portoghese;news;hls;No;Sì;free;https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8;;;Diretta HLS pubblica · tvbrusque.com.br
+tvcultura;TV Cultura;Brasile;BR;Sud America;Portoghese;culture;hls;Sì;Sì;free;https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8;manifest+video-segment;;Emittente pubblica brasiliana in portoghese.
+tvcamara;TV Câmara;Brasile;BR;Sud America;Portoghese;government;hls;Sì;Sì;free;https://stream3.camara.gov.br/tv1/manifest.m3u8;manifest+decoded-video-frames;;H.264/AAC, fMP4
+world_br_efb468d6afa1b9;TV Life America;Brasile;BR;Sud America;Portoghese;culture;hls;No;Sì;free;https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8;;;Diretta HLS pubblica · tvlifeamerica.com
+world_br_c9bbf402f61dae;TV Passo Fundo;Brasile;BR;Sud America;Portoghese;general;hls;No;Sì;free;https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8;;;Diretta HLS pubblica · tvpassofundo.com.br
+world_br_d8945a6663f06d;TV UFOP;Brasile;BR;Sud America;Portoghese;general;hls;No;Sì;free;https://app.tvufop.com.br/hls/tvufop.m3u8;;;Diretta HLS pubblica · tv.ufop.br
+world_br_35e79d7469541e;TV Vila Real;Brasile;BR;Sud America;Portoghese;general;hls;No;Sì;free;https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8;;;Diretta HLS pubblica · gazetadigital.com.br
+world_br_b0430992c187b2;TV Zoom;Brasile;BR;Sud America;Portoghese;entertainment;hls;No;Sì;free;https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8;;;Diretta HLS pubblica · tvzoom.com.br
+world_br_6ad5a4247385eb;TV+Pet;Brasile;BR;Sud America;Portoghese;entertainment;hls;No;Sì;free;https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8;;;Diretta HLS pubblica · tvmaispet.com.br
+br-tve-rs;TVE Rio Grande do Sul;Brasile;BR;;Portoghese;culture;hls;Sì;Sì;Non indicato;https://streaming.procergs.com.br:8443/tve/smil:tve-s.smil/playlist.m3u8;;;
+world_br_d5db177c6cea8b;TVitape;Brasile;BR;Sud America;Portoghese;general;hls;No;Sì;free;https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8;;;Diretta HLS pubblica · tvitape.com.br
+world_br_df82dd23d31995;TVLatinaSat;Brasile;BR;Sud America;Portoghese;general;hls;No;Sì;free;https://www.latinasat.com.br/hls/live/stream/index.m3u8;;;Diretta HLS pubblica · latinasat.com.br
+world_br_5ebf1868c59997;UMA TV;Brasile;BR;Sud America;Portoghese;entertainment;hls;No;Sì;free;https://umatv.nuvemplay.live/hls/stream.m3u8;;;Diretta HLS pubblica · umatv.com.br
+world_br_cae3f8d9a5faa3;VEJA+ TV;Brasile;BR;Sud America;Portoghese;news;hls;No;Sì;free;https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja.m3u8;;;Diretta HLS pubblica · veja.abril.com.br
+wt353-bg-agro-tv;Agro TV;Bulgaria;BG;;Bulgaro;culture;hls;Sì;Sì;free;https://restr2.bgtv.bg/agro/hls/agro.m3u8;;;Diretta nel lettore nativo.
+world_bg_eb08a4091a373d;Code Fashion TV;Bulgaria;BG;Europa;Bulgaro;entertainment;hls;No;Sì;free;https://cdn2.invivo.bg/Codefashion_5500/index.m3u8;;;Diretta HLS pubblica · tv.codefashion.bg
+bg-hope-channel;Hope Channel Bulgaria;Bulgaria;BG;;Bulgaro;faith;hls;Sì;Sì;free;https://hc1.hopetv.bg/live/hopetv_all.smil/playlist.m3u8;;;Diretta nel lettore nativo.
+bg-travel-tv;Travel TV;Bulgaria;BG;;Bulgaro;culture;hls;Sì;Sì;free;https://streamer103.neterra.tv/travel/live.m3u8;;;Diretta nel lettore nativo.
+world_bg_82c9acc9ba225f;TV Spravedliva Bulgariya;Bulgaria;BG;Europa;Bulgaro;general;hls;No;Sì;free;https://tv.tvsb.bg/112.m3u8;;;Diretta HLS pubblica · tvsb.bg
+wt353-bf-filinfo-tv;Filinfo TV;Burkina Faso;BF;;Francese;news;hls;Sì;Sì;free;https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8;;;Diretta nel lettore nativo.
+world_bi_052653b9f9bfc3;Buja TV;Burundi;BI;Africa;Rundi;entertainment;hls;No;Sì;free;https://cfatunwadigital.streamguys1.com/brilatv/brilatv/playlist.m3u8;;;Diretta HLS pubblica · bujamedia.com
+bi-rtnb-1;RTNB · Chaîne 1;Burundi;BI;;Kirundi;general;hls;Sì;Sì;free;https://tv1-stream.rtnb.bi/hls/master.m3u8;;;Diretta nel lettore nativo.
+bi-rtnb-2;RTNB · Chaîne 2;Burundi;BI;;Kirundi;general;hls;Sì;Sì;free;https://tv2-stream.rtnb.bi/hls/master.m3u8;;;Diretta nel lettore nativo.
+kh-bayon;Bayon TV;Cambogia;KH;;Khmer;general;hls;Sì;Sì;free;https://live.krongkhmernews.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8;;;Diretta nel lettore nativo.
+world_kh_8d2d4a90846595;CTN;Cambogia;KH;Asia;Khmer;general;hls;No;Sì;free;https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8;;;Diretta HLS pubblica · ctn.com.kh
+world_kh_0ef35901ca5613;EBC Lifelong Learning;Cambogia;KH;Asia;Khmer;education;hls;No;Sì;free;https://iptv.ebc.edu.kh/iptv/channel/2.m3u8;;;Diretta HLS pubblica · ebc.edu.kh
+wt353-kh-sangkem-tv;Sangkem TV;Cambogia;KH;;Khmer;faith;hls;Sì;Sì;free;https://live.sangkemtv.com/memfs/sangkem.m3u8;;;Diretta nel lettore nativo.
+kh-tvk;TVK;Cambogia;KH;Asia;Khmer;general;hls;Sì;Sì;free;https://live.kh.malimarcdn.com/live/tvk.stream/playlist.m3u8;publisher-native-decoded-3.3;;Diretta nel lettore nativo.
+kh-tvk2;TVK 2;Cambogia;KH;Asia;Khmer;general;hls;Sì;Sì;free;https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8;publisher-native-decoded-3.3;;Diretta nel lettore nativo.
+world_kh_8c892e71c8321f;Wiki TV;Cambogia;KH;Asia;Khmer;education;hls;No;Sì;free;https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8;;;Diretta HLS pubblica · poscardigital.com
+world_cm_f64f71762d87e3;CAM 10 TV;Camerun;CM;Africa;Francese;general;hls;No;Sì;free;https://stream.it-innov.com/cam10tv/index.m3u8;;;Diretta HLS pubblica · cam10tv.com
+world_cm_aeea8fdacf8e64;Dream Channel;Camerun;CM;Africa;Francese;culture;hls;No;Sì;free;https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8;;;Diretta HLS pubblica · webtv.dreamtv.cm
+wt355-cm-laura-dave-media-tv;Laura Dave Media TV;Camerun;CM;;Francese;general;hls;Sì;Sì;free;https://streaming.lauradavemedia.com/ldm/index.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+wt353-ca-azan-tv;Azan TV;Canada;CA;;Bengalese;faith;hls;Sì;Sì;free;https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8;;;Diretta nel lettore nativo.
+world_ca_19a49fb23ae720;CBC News Network;Canada;CA;Nord America;Inglese;news;hls;No;Sì;free;https://d2ny9lo79ujali.cloudfront.net/CBC_News_International.m3u8;;;Diretta HLS pubblica · cbc.ca
+ca-citynews-alberta;CityNews Alberta 24/7;Canada;CA;;Inglese;news;hls;Sì;Sì;Non indicato;https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8;;;
+ca-citynews-toronto;CityNews Toronto 24/7;Canada;CA;;Inglese;news;hls;Sì;Sì;Non indicato;https://citynewsregional.akamaized.net/hls/live/20002916/Regional_Live_6/master.m3u8;;;
+ca-citynews-vancouver;CityNews Vancouver 24/7;Canada;CA;;Inglese;news;hls;Sì;Sì;Non indicato;https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8;;;
+wt353-ca-deshebideshe-tv;DesheBideshe TV;Canada;CA;;Bengalese;general;hls;Sì;Sì;free;https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8;;;Diretta nel lettore nativo.
+world_ca_f9d4a55cb8b23d;Doyel TV;Canada;CA;Nord America;Bengalese;culture;hls;No;Sì;free;https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8;;;Diretta HLS pubblica · doyeltv.com
+wt353-ca-hamdard-tv;Hamdard TV;Canada;CA;;Punjabi;news;hls;Sì;Sì;free;https://tv.hamdardtv.com/hamdard/index.m3u8;;;Diretta nel lettore nativo.
+wt353-ca-icnet-1;ICnet 1;Canada;CA;;Persiano;faith;hls;Sì;Sì;free;https://icnet1hls.wns.live/hls/stream.m3u8;;;Diretta nel lettore nativo.
+wt353-ca-icnet-2;ICnet 2;Canada;CA;;Persiano;faith;hls;Sì;Sì;free;https://icnet2hls.wns.live/hls/stream.m3u8;;;Diretta nel lettore nativo.
+wt353-ca-icnet-3;icnet 3;Canada;CA;;Persiano;faith;hls;Sì;Sì;free;https://ic3hls.wns.live/hls/stream.m3u8;;;Diretta nel lettore nativo.
+savoir;Savoir Média;Canada;CA;Nord America;Francese;culture;hls;Sì;Sì;free;https://hls.savoir.media/live/stream.m3u8;manifest+video-segment;;Televisione culturale francofona del Québec.
+world_ca_77f50fa5ecdfce;Sohail TV;Canada;CA;Nord America;Prd;general;hls;No;Sì;free;https://iptv.sohailtv.com/sohail/playlist/index.m3u8;;;Diretta HLS pubblica · sohailtv.com
+wt353-ca-stingray-classica;Stingray Classica;Canada;CA;;Inglese;music;hls;Sì;Sì;free;https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8;;;Diretta nel lettore nativo.
+wt353-ca-stingray-djazz;Stingray DJAZZ;Canada;CA;;Inglese;music;hls;Sì;Sì;free;https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8;;;Diretta nel lettore nativo.
+world_ca_aee00180b38821;Stingray Holidayscapes;Canada;CA;Nord America;Inglese;music;hls;No;Sì;free;https://lotus.stingray.com/manifest/holidayscapes-hol001ads_hol001-montreal/samsungtvplus/master.m3u8;;;Diretta HLS pubblica · stingray.com
+wt353-ca-stingray-naturescape;Stingray Naturescape;Canada;CA;;Inglese;music;hls;Sì;Sì;free;https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8;;;Diretta nel lettore nativo.
+wt355-cv-tv-cidade;TV Cidade;Capo Verde;CV;;Portoghese;music;hls;Sì;Sì;free;https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_bq_4661c2eeb48902;Bonaire.tv;Caraibi Olandesi;BQ;Nord America;Olandese;culture;hls;No;Sì;free;https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8;;;Diretta HLS pubblica · bonaire.tv
+world_bq_77385b9018d6ae;NosTV Bonaire 2;Caraibi Olandesi;BQ;Nord America;Papiamento;general;hls;No;Sì;free;https://stream2.nostvbonaire.com/hls/0/stream.m3u8;;;Diretta HLS pubblica · nostvbonaire.com
+world_cz_de92cbd2094cf9;Barrandov Krimi;Cechia;CZ;Europa;Ceco;general;hls;No;Sì;free;https://dash4.antik.sk/live/test_barrandov_plus_atk_1200/playlist.m3u8;;;Diretta HLS pubblica · barrandov.tv
+world_cz_d577ad9136d152;Current Time TV;Cechia;CZ;Europa;Russo;news;hls;No;Sì;free;https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8;;;Diretta HLS pubblica · currenttime.tv
+cz-currenttime;Current Time · Настоящее Время;Cechia;CZ;Europa;Russo;news;hls;Sì;Sì;free;https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/playlist.m3u8;;"Flusso pubblicato dall’emittente; decodifica campione primaria e backup";Diretta nel lettore nativo.
+world_cz_669fcf54f0c578;Elektrika TV;Cechia;CZ;Europa;Ceco;general;hls;No;Sì;free;https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8;;;Diretta HLS pubblica · elektrika.tv
+wt353-cz-jc1;JC1;Cechia;CZ;;Ceco;general;hls;Sì;Sì;free;https://stream.jc1.cz/hls/jc1.m3u8;;;Diretta nel lettore nativo.
+world_cz_92ecf0f23acf90;Mnau TV;Cechia;CZ;Europa;Ceco;general;hls;No;Sì;free;https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8;;;Diretta HLS pubblica · imnau.cz
+wt353-cz-polar-tv;Polar TV;Cechia;CZ;;Ceco;general;hls;Sì;Sì;free;https://stream.polar.cz/polar/polarlive-1/playlist.m3u8;;;Diretta nel lettore nativo.
+wt354-td-tele-tchad;Télé Tchad;Ciad;TD;;Francese;general;hls;Sì;Sì;free;https://tchadlive.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8;;;Lettore nativo
+world_cl_f5c264ab0a3cae;13C;Cile;CL;Sud America;Spagnolo;culture;hls;No;Sì;free;https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8;;;Diretta HLS pubblica · 13.cl
+world_cl_fd610348b59e25;ADN TV;Cile;CL;Sud America;Spagnolo;news;hls;No;Sì;free;https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8;;;Diretta HLS pubblica · adnradio.cl
+world_cl_7079924228e95a;Chile Channel;Cile;CL;Sud America;Spagnolo;culture;hls;No;Sì;free;https://v2.tustreaming.cl/chilechannel/index.m3u8;;;Diretta HLS pubblica · chilechanneltv.cl
+wt353-cl-coyhaique-tv;Coyhaique TV;Cile;CL;;Spagnolo;general;hls;Sì;Sì;free;https://v2.tustreaming.cl/coyhaiquetv/index.m3u8;;;Diretta nel lettore nativo.
+wt353-cl-el-3-de-conce;El 3 de Conce;Cile;CL;;Spagnolo;general;hls;Sì;Sì;free;https://5ff3d9babae13.streamlock.net/xedkektnqj/xedkektnqj/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-cl-el-centro-tv;El Centro TV;Cile;CL;;Spagnolo;news;hls;Sì;Sì;free;https://v1.tustreaming.cl/diarioelcentrotv/index.m3u8;;;Diretta nel lettore nativo.
+wt353-cl-osorno-tv;Osorno TV;Cile;CL;;Spagnolo;general;hls;Sì;Sì;free;https://envivo.osornotv.cl/memfs/cb5800be-330b-40c9-8519-af788c7e29eb.m3u8;;;Diretta nel lettore nativo.
+cl-retromusica;Retro Música Chile;Cile;CL;;Spagnolo;music;hls;Sì;Sì;Non indicato;https://vdochile.com:3864/stream/play.m3u8;;;
+wt353-cl-solo-tv;Solo TV;Cile;CL;;Spagnolo;general;hls;Sì;Sì;free;https://sproxy.solotv.cl/hls/live/fhd.m3u8;;;Diretta nel lettore nativo.
+world_cl_d671684bb58a2b;Suyai TV;Cile;CL;Sud America;Spagnolo;culture;hls;No;Sì;free;https://trun.suyaitv.cl/memfs/1255a743-cd41-40a8-86c4-d264ee16ebf3.m3u8;;;Diretta HLS pubblica · suyaitv.cl
+world_cl_0195cfeb3e00a9;Wapp;Cile;CL;Sud America;Spagnolo;entertainment;hls;No;Sì;free;https://stream.wapptv.cl/video/index.m3u8;;;Diretta HLS pubblica · wapptv.cl
+world_cn_5214fa36a84c70;CCTV-4 America;Cina;CN;Asia;Cinese;general;hls;No;Sì;free;https://cdnbarinas.tvzamora.com/cctv/index.m3u8;;;Diretta HLS pubblica · tv.cctv.com
+wt353-cn-cgtn;CGTN;Cina;CN;;Inglese;news;hls;Sì;Sì;free;https://english-livebkali.cgtn.com/live/encgtn.m3u8;;;Diretta nel lettore nativo.
+wt353-cn-cgtn-arabic;CGTN Arabic;Cina;CN;;Arabo;news;hls;Sì;Sì;free;https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-cn-cgtn-documentary;CGTN Documentary;Cina;CN;;Inglese;culture;hls;Sì;Sì;free;https://english-livebkali.cgtn.com/live/doccgtn.m3u8;;;Diretta nel lettore nativo.
+wt353-cn-cgtn-french;CGTN French;Cina;CN;;Francese;news;hls;Sì;Sì;free;https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-cn-cgtn-russian;CGTN Russian;Cina;CN;;Russo;news;hls;Sì;Sì;free;https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-cn-cgtn-spanish;CGTN Spanish;Cina;CN;;Spagnolo;news;hls;Sì;Sì;free;https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-cn-dongguan-comprehensive-news-channel;Dongguan Comprehensive News Channel;Cina;CN;;Cinese mandarino;news;hls;Sì;Sì;free;https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8;;;Diretta nel lettore nativo.
+wt353-cn-guangzhou-tv;Guangzhou TV;Cina;CN;;Cinese mandarino;general;hls;Sì;Sì;free;https://tencentplaybusiness.gztv.com/live/zonghes.m3u8;;;Diretta nel lettore nativo.
+wt353-cn-harbin-comprehensive-news-channel;Harbin Comprehensive News Channel;Cina;CN;;Cinese mandarino;news;hls;Sì;Sì;free;https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594;;;Diretta nel lettore nativo.
+wt353-cn-harbin-movie-channel;Harbin Movie Channel;Cina;CN;;Cinese mandarino;entertainment;hls;Sì;Sì;free;https://stream.hrbtv.net/yspd/playlist.m3u8;;;Diretta nel lettore nativo.
+world_cn_923d66df5504d2;Hebei TV;Cina;CN;Asia;Cinese;general;hls;No;Sì;free;https://event.pull.hebtv.com/live/live101.m3u8;;;Diretta HLS pubblica · hebtv.com.cn
+wt353-cn-jiangsu-public-news-channel;Jiangsu Public & News Channel;Cina;CN;;Cinese mandarino;general;hls;Sì;Sì;free;https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8;;;Diretta nel lettore nativo.
+cn-suzhou;Suzhou 4K · 苏州电视;Cina;CN;Asia;Cinese mandarino;general;hls;Sì;Sì;free;https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8;;"Manifest e segmento HTTPS, 3 fotogrammi decodificati; grafica dell’emittente verificata sul video";Richiede un dispositivo compatibile con il segnale 4K.
+cn-zhejiang-int;Zhejiang International · 浙江国际;Cina;CN;Asia;Cinese mandarino;general;hls;Sì;Sì;free;https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8;;"Manifest e segmento HTTPS, 3 fotogrammi decodificati; grafica dell’emittente verificata sul video";Diretta nel lettore nativo.
+cn-zhejiang-news;浙江新闻 · Zhejiang News;Cina;CN;Asia;Cinese mandarino;news;hls;Sì;Sì;free;https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8;;"Manifest e segmento HTTPS, 3 fotogrammi decodificati; grafica dell’emittente verificata sul video";Diretta nel lettore nativo.
+world_cy_5c4c91840a0123;BRT 1;Cipro;CY;Europa;Turco;general;hls;No;Sì;free;https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8;;;Diretta HLS pubblica · brtk.net
+world_cy_a2a29aabdb67cd;Omega Channel;Cipro;CY;Europa;Greco;general;hls;No;Sì;free;https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8;;;Diretta HLS pubblica · omegatv.com.cy
+cy-riksat;RIK Sat · ΡΙΚ Sat;Cipro;CY;Europa;Greco;general;hls;Sì;Sì;free;https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8;;3 fotogrammi decodificati;Diretta nel lettore nativo.
+cy-sigmatv;Sigma TV;Cipro;CY;Europa;Greco;general;hls;Sì;Sì;free;https://sl2.sigmatv.com/hls/live.m3u8;;"URL dalla pagina ufficiale; tre fotogrammi decodificati";Diretta nel lettore nativo.
+wt353-co-aupur-television;Aupur Televisión;Colombia;CO;;Spagnolo;general;hls;Sì;Sì;free;https://canal.aupurtv.co/live/stream/index.m3u8;;;Diretta nel lettore nativo.
+world_co_efe2acf421497e;Buenisima Radio TV;Colombia;CO;Sud America;Spagnolo;music;hls;No;Sì;free;https://canal.mediaserver.com.co/live/buenisimatv.m3u8;;;Diretta HLS pubblica · canal.mediaserver.com.co
+wt353-co-canal-55-telemorisco-tv;Canal 55 Telemorisco TV;Colombia;CO;;Spagnolo;general;hls;Sì;Sì;free;https://canal.mediaserver.com.co/live/telemorisco.m3u8;;;Diretta nel lettore nativo.
+wt353-co-canal-9-cosespu;Canal 9 Cosespu;Colombia;CO;;Spagnolo;general;hls;Sì;Sì;free;https://video2.lhdserver.es/canal9cosespu/live.m3u8;;;Diretta nel lettore nativo.
+canalinst;Canal Institucional;Colombia;CO;Sud America;Spagnolo;government;hls;Sì;Sì;free;https://streaming.rtvc.gov.co/TV_CanalInstitucional_live/smil:live.smil/playlist.m3u8;manifest+video-segment;;Diretta pubblica RTVC.
+world_co_2a28e5eb8dfa40;Eduvision;Colombia;CO;Sud America;Spagnolo;education;hls;No;Sì;free;https://stmv3.voxtvhd.com.br/conex2/conex2/playlist.m3u8;;;Diretta HLS pubblica · eduvision.com.co
+wt353-co-el-mundo-del-campo;El Mundo del Campo;Colombia;CO;;Spagnolo;culture;hls;Sì;Sì;free;https://movil.ejeserver.com/live/elmundodelcampo.m3u8;;;Diretta nel lettore nativo.
+wt353-co-frecuencia-f-tv;Frecuencia F TV;Colombia;CO;;Spagnolo;faith;hls;Sì;Sì;free;https://tv.frecuenciaf.com/live/envivo_1080p4000kbs/index.m3u8;;;Diretta nel lettore nativo.
+world_co_e93f675f77304a;Kalu TV;Colombia;CO;Sud America;Spagnolo;general;hls;No;Sì;free;https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8;;;Diretta HLS pubblica · kaludecolombia.com
+senalco;Señal Colombia;Colombia;CO;Sud America;Spagnolo;culture;hls;Sì;Sì;free;https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8;manifest+video-segment;;TV pubblica, informazione e cultura.
+world_kr_c846a1d96f11ec;ABN;Corea del Sud;KR;Asia;Coreano;general;hls;No;Sì;free;https://vod2.abn.co.kr/IPHONE/abn.m3u8;;;Diretta HLS pubblica · abn.co.kr
+world_kr_1cb8952587103b;Arirang TV;Corea del Sud;KR;Asia;Inglese;news;hls;No;Sì;free;https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8;;;Diretta HLS pubblica · arirang.com
+wt353-kr-g1-television;G1 Television;Corea del Sud;KR;;Coreano;general;hls;Sì;Sì;free;https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8;;;Diretta nel lettore nativo.
+kr-jeju;Jeju MBC;Corea del Sud;KR;;Coreano;regional;hls;Sì;Sì;free;https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-kr-jibs-jeju;JIBS Jeju;Corea del Sud;KR;;Coreano;general;hls;Sì;Sì;free;https://media.jibs.co.kr/stream/1/play.m3u8;;;Diretta nel lettore nativo.
+kr-ktv;KTV 국민방송;Corea del Sud;KR;;Coreano;government;hls;Sì;Sì;free;https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-kr-oun-korea-national-open-university;OUN · Korea National Open University;Corea del Sud;KR;;Coreano;education;hls;Sì;Sì;free;https://live.knou.ac.kr/knou1/live1/playlist.m3u8;;;Diretta nel lettore nativo.
+world_kr_6df40b08f31144;TBS TV;Corea del Sud;KR;Asia;Coreano;general;hls;No;Sì;free;https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8;;;Diretta HLS pubblica · tbs.seoul.kr
+world_ci_b9e761986fdf73;7 Info;Costa d’Avorio;CI;Africa;Francese;news;hls;No;Sì;free;https://stream.7info.net/live/7info/index.m3u8;;;Diretta HLS pubblica · 7info.ci
+wt353-ci-benie-tv;Benie TV;Costa d’Avorio;CI;;Francese;faith;hls;Sì;Sì;free;https://tv.voozmedia.fun/benietv/index.m3u8;;;Diretta nel lettore nativo.
+world_cr_2a0448097e4e38;Agrotendencia TV;Costa Rica;CR;Nord America;Spagnolo;culture;hls;No;Sì;free;https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8;;;Diretta HLS pubblica · agrotendencia.tv
+wt353-cr-garabito-tv;Garabito TV;Costa Rica;CR;;Spagnolo;general;hls;Sì;Sì;free;https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8;;;Diretta nel lettore nativo.
+cr-quince-ucr;Quince UCR;Costa Rica;CR;;Spagnolo;culture;hls;Sì;Sì;free;https://wowza.ucr.ac.cr/quinceucr/_definst_/quinceucr.stream/playlist.m3u8;;;Diretta nel lettore nativo.
+wt354-cr-soy-plancha-tv;SOY Plancha TV;Costa Rica;CR;;Spagnolo;music;hls;Sì;Sì;free;https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8;;;Lettore nativo
+world_cr_be67f0c7eb61b2;TicaVision;Costa Rica;CR;Nord America;Spagnolo;general;hls;No;Sì;free;https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8;;;Diretta HLS pubblica · ticavisiontv.com
+wt354-cr-video-tour-channel;Video Tour Channel;Costa Rica;CR;;Spagnolo;culture;hls;Sì;Sì;free;https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8;;;Lettore nativo
+world_cr_3b9cdcbdf7105d;¡OPA!;Costa Rica;CR;Nord America;Spagnolo;entertainment;hls;No;Sì;free;https://5f1af61612fb5.streamlock.net/genteopa/videogenteopa_720p/playlist.m3u8;;;Diretta HLS pubblica · genteopa.com
+hr-diadora;Diadora TV;Croazia;HR;;Croato;regional;hls;Sì;Sì;free;https://diadoratv.stream/live/diadora/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-hr-shift-tv;Shift TV;Croazia;HR;;Croato;general;hls;Sì;Sì;free;https://hls.shift.tv/live/shifttv/playlist.m3u8;;;Diretta nel lettore nativo.
+world_cw_f7daba1c366202;VAM TV;Curaçao;CW;Nord America;Olandese;music;hls;No;Sì;free;https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8;;;Diretta HLS pubblica · vamcuracao.com
+world_dk_076cf862abe95e;DRTV;Danimarca;DK;Europa;Danese;general;hls;No;Sì;free;https://drlivedrtvahls.akamaized.net/hls/live/2113613/drlivedrtva/master.m3u8;;;Diretta HLS pubblica · dr.dk
+dk-folketinget;TV Folketinget;Danimarca;DK;;Danese;government;hls;Sì;Sì;Non indicato;https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8;;;
+ecuadortv;Ecuador TV;Ecuador;EC;Sud America;Spagnolo;general;hls;Sì;Sì;free;https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8;manifest+decoded-video-frames;;H.264 1920×1080
+world_ec_c77064416b7d71;LatacungaTV;Ecuador;EC;Sud America;Spagnolo;entertainment;hls;No;Sì;free;https://stmv1.voxtvhd.com.br/latacungatv/latacungatv/playlist.m3u8;;;Diretta HLS pubblica · latacungatv.com
+world_ec_b6b732d379ea90;Manavision;Ecuador;EC;Sud America;Spagnolo;culture;hls;No;Sì;free;https://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8;;;Diretta HLS pubblica · manavision.ec
+wt353-ec-milenium-tvi;Milenium Tvi;Ecuador;EC;;Spagnolo;general;hls;Sì;Sì;free;https://app.viloud.tv/hls/channel/c8984eee3163b175a0c725860f53749d.m3u8;;;Diretta nel lettore nativo.
+ec-legislativa;TV Legislativa Ecuador;Ecuador;EC;Sud America;Spagnolo;government;hls;Sì;Sì;free;https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8;publisher-native-decoded-3.3;;Diretta nel lettore nativo.
+world_ec_5ded6b4d5f81f5;UCSG TV;Ecuador;EC;Sud America;Spagnolo;education;hls;No;Sì;free;https://webcato.laouy.win/canal/index.m3u8;;;Diretta HLS pubblica · catomedia.net
+eg-aghapy-tv;Aghapy TV · أغابي;Egitto;EG;;Arabo;faith;hls;Sì;Sì;free;https://m1.livecdn.io/redirect/aghapy.tv/aghapy.smil?type=m3u8;;;Diretta nel lettore nativo.
+world_eg_5385a7e5d60cdf;Al Ghad TV;Egitto;EG;Africa;Arabo;news;hls;No;Sì;free;https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8;;;Diretta HLS pubblica · alghad.tv
+eg-ctv-coptic;CTV Egypt · القبطية;Egitto;EG;;Arabo;faith;hls;Sì;Sì;free;https://ctv.icopts.app/CTV/index.m3u8;;;Diretta nel lettore nativo.
+world_eg_586de747bd2411;MBC Masr;Egitto;EG;Africa;Arabo;general;hls;No;Sì;free;https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8;;;Diretta HLS pubblica · mbc.net
+world_eg_4ad8a3954f6562;Watan TV;Egitto;EG;Africa;Arabo;general;hls;No;Sì;free;https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8;;;Diretta HLS pubblica · watanegypt.tv
+world_sv_54d93eb0f12ba9;Canal 10;El Salvador;SV;Nord America;Spagnolo;general;hls;No;Sì;free;https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8;;;Diretta HLS pubblica · noticiero.sv
+world_sv_71884f8ddb216c;Canal 11 TuTV;El Salvador;SV;Nord America;Spagnolo;general;hls;No;Sì;free;https://stream.giostreaming.app/canal11/canal11.m3u8;;;Diretta HLS pubblica · canal11.com.sv
+sv-canal12;Canal 12;El Salvador;SV;;Spagnolo;general;hls;Sì;Sì;free;https://ddycmnicl95kp.cloudfront.net/live/rury2ckyqgw9/master.m3u8;;;Diretta nel lettore nativo.
+world_sv_9be18255b5e4a1;Canal TRV;El Salvador;SV;Nord America;Spagnolo;general;hls;No;Sì;free;https://stream.ontvmx.com/ontv/CNMLXR0Z6FPtGdjcI4/playlist.m3u8;;;Diretta HLS pubblica · diariotrv.com
+world_sv_9eb4d71b3ccf02;Megavision Canal 21;El Salvador;SV;Nord America;Spagnolo;general;hls;No;Sì;free;https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/master.m3u8;;;Diretta HLS pubblica · megavision.com.sv
+world_sv_210cf40fb2e8e7;SolTV;El Salvador;SV;Nord America;Spagnolo;general;hls;No;Sì;free;https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8;;;Diretta HLS pubblica · radiomorazan.net
+world_sv_a0bf081082e68a;TL+;El Salvador;SV;Nord America;Spagnolo;kids;hls;No;Sì;free;https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8;;;Diretta HLS pubblica · tlmas.elektamedia.com
+world_ae_7c709e9bb8cd5e;Al Arabiya Business;Emirati Arabi Uniti;AE;Asia;Arabo;economy;hls;No;Sì;free;https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8;;;Diretta HLS pubblica · alarabiya.net
+world_ae_1d57b1a3e19373;Al Arabiya Programs;Emirati Arabi Uniti;AE;Asia;Arabo;culture;hls;No;Sì;free;https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8;;;Diretta HLS pubblica · alarabiya.net
+wt353-ae-al-shallal-tv;Al Shallal TV;Emirati Arabi Uniti;AE;;Arabo;general;hls;Sì;Sì;free;https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8;;;Diretta nel lettore nativo.
+world_ae_74d6ad3ae84c33;Alarabiya;Emirati Arabi Uniti;AE;Asia;Arabo;news;hls;No;Sì;free;https://live.alarabiya.net/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_1080p/chunks.m3u8;;;Diretta HLS pubblica · alarabiya.net
+skyarabia;Sky News Arabia;Emirati Arabi Uniti;AE;Asia;Arabo;news;hls;Sì;Sì;free;https://stream.skynewsarabia.com/ott/ott.m3u8;;;Diretta nel lettore nativo.
+world_ae_2d1b8122d38e6c;Sky News Arabia Vertical;Emirati Arabi Uniti;AE;Asia;Arabo;news;hls;No;Sì;free;https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8;;;Diretta HLS pubblica · skynewsarabia.com
+world_er_faf4c1a82be022;ERi-TV 1;Eritrea;ER;Africa;Tigrino;general;hls;No;Sì;free;https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8;;;Diretta HLS pubblica · dendenmedia.com
+world_ee_b4733c9424b12f;Best of Dance TV;Estonia;EE;Europa;Inglese;music;hls;No;Sì;free;https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8;;;Diretta HLS pubblica · dancetv.net
+wt353-ee-etv;ETV;Estonia;EE;;Estone;general;hls;Sì;Sì;free;https://sb.err.ee/live/etv.m3u8;;;Diretta nel lettore nativo.
+wt353-ee-etv2;ETV2;Estonia;EE;;Estone;kids;hls;Sì;Sì;free;https://sb.err.ee/live/etv2.m3u8;;;Diretta nel lettore nativo.
+ee-life-tv;Life TV;Estonia;EE;;Russo;faith;hls;Sì;Sì;free;https://lifetv.bitflip.ee/live/stream1.m3u8;;;Diretta nel lettore nativo.
+world_ee_ecffd00565815f;Vantage Classic;Estonia;EE;Europa;Inglese;music;hls;No;Sì;free;https://hls.vantagetv.ee/vclassic_stream/index.m3u8;;;Diretta HLS pubblica · vantagetv.ee
+world_ee_7543967ec5d8a0;Vantage Dance;Estonia;EE;Europa;Inglese;music;hls;No;Sì;free;https://hls.vantagetv.ee/vdance_stream/main_stream.m3u8;;;Diretta HLS pubblica · vantagetv.ee
+bloombergeu;Bloomberg TV Europe;Europa;EU;Europa;Inglese;economy;hls;Sì;Sì;free;https://www.bloomberg.com/media-manifest/streams/eu.m3u8;manifest+video-segment;;Diretta europea: finanza e mercati.
+world_ph_1de0fe60f6dd33;Abante TV;Filippine;PH;Asia;Inglese;news;hls;No;Sì;free;https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8;;;Diretta HLS pubblica · abante.com.ph
+fi-himlen;Himlen TV7;Finlandia;FI;;Svedese;faith;hls;Sì;Sì;Non indicato;https://vod.tv7.fi/tv7-se/smil:tv7-se.smil/playlist.m3u8?platform=web;;;
+world_fi_0e95cdd6b53276;Jim;Finlandia;FI;Europa;Finlandese;entertainment;hls;No;Sì;free;https://live-fi.tvkaista.net/jim/live.m3u8?hd=true;;;Diretta HLS pubblica · jimtv.fi
+world_fi_bdb31b8260b09c;JRTV Jarviradio;Finlandia;FI;Europa;Finlandese;music;hls;No;Sì;free;https://streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8;;;Diretta HLS pubblica · jarviradio.fi
+wt353-fi-nar-tv;Nar-TV;Finlandia;FI;;Svedese;general;hls;Sì;Sì;free;https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8;;;Diretta nel lettore nativo.
+world_fi_ddae2983d27962;Navahang TV;Finlandia;FI;Europa;Persiano;music;hls;No;Sì;free;https://hls.navahang.live/hls/stream.m3u8;;;Diretta HLS pubblica · navahang.com
+world_fi_e5d0cc7128632a;Onni TV;Finlandia;FI;Europa;Finlandese;general;hls;No;Sì;free;https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8;;;Diretta HLS pubblica · onnitv.fi
+fi-taivastv7;Taivas TV7;Finlandia;FI;;Finlandese;faith;hls;Sì;Sì;Non indicato;https://vod.tv7.fi/tv7-fi/smil:tv7-fi.smil/playlist.m3u8?platform=web;;;
+wt354-fi-yle-teema-fem-internazionale;Yle Teema & Fem · Internazionale;Finlandia;FI;;Svedese;culture;hls;Sì;Sì;free;https://yletvworld.akamaized.net/hls/live/622547/yletvteemafemw/index.m3u8;;;Lettore nativo
+wt354-fi-yle-tv1-internazionale;Yle TV1 · Internazionale;Finlandia;FI;;Finlandese;general;hls;Sì;Sì;free;https://yletvworld.akamaized.net/hls/live/622540/yletv1w/index.m3u8;;;Lettore nativo
+wt354-fi-yle-tv2-internazionale;Yle TV2 · Internazionale;Finlandia;FI;;Finlandese;general;hls;Sì;Sì;free;https://yletvworld.akamaized.net/hls/live/622541/yletv2w/index.m3u8;;;Lettore nativo
+fr-bfmbusiness;BFM Business;Francia;FR;;Francese;economy;hls;Sì;Sì;Non indicato;https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8;;;
+fr-bfmlyon;BFM Lyon;Francia;FR;;Francese;regional;hls;Sì;Sì;Non indicato;https://live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com/master.m3u8;;;
+bfm;BFMTV · Direct;Francia;FR;;Francese;news;hls;Sì;Sì;Non indicato;https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/master.m3u8;;;
+world_fr_ab74f92c119cf5;France 24;Francia;FR;Europa;Francese;news;hls;No;Sì;free;https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_2300.m3u8;;;Diretta HLS pubblica · france24.com
+fr24;France 24 · Français;Francia;FR;;Francese;news;hls;Sì;Sì;Non indicato;https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8;;;
+wt353-fr-le-figaro-tv-ile-de-france;Le Figaro TV Ile-de-France;Francia;FR;;Francese;general;hls;Sì;Sì;free;https://static.lefigaro.fr/secom/tnt.m3u8;;;Diretta nel lettore nativo.
+wt353-fr-zenith;zenith;Francia;FR;;Francese;general;hls;Sì;Sì;free;https://live.azenagroup.com/zenith/index.ll.m3u8;;;Diretta nel lettore nativo.
+wt355-gm-qtv-gambia;QTV Gambia;Gambia;GM;;Inglese;general;hls;Sì;Sì;free;https://player.qtv.gm/hls/live.stream.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_ge_9ac3b253381268;1TV;Georgia;GE;Asia;Georgiano;general;hls;No;Sì;free;https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8;;;Diretta HLS pubblica · 1tv.ge
+world_ge_a903256a1c4d7c;2 TV;Georgia;GE;Asia;Georgiano;general;hls;No;Sì;free;https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8;;;Diretta HLS pubblica · rustavi2.ge
+world_ge_f3239498b56dbf;Apsua TV;Georgia;GE;Asia;Russo;general;hls;No;Sì;free;https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?blstid=null;;;Diretta HLS pubblica · apsua.tv
+world_ge_204bcb70850c98;Formula;Georgia;GE;Asia;Georgiano;news;hls;No;Sì;free;https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8;;;Diretta HLS pubblica · formula.ge
+world_ge_d527aea0ab2838;Imedi TV;Georgia;GE;Asia;Georgiano;general;hls;No;Sì;free;https://tv.cdn.xsg.ge/imedihd/index.m3u8;;;Diretta HLS pubblica · imedi.ge
+ge-rioni;Rioni TV 2;Georgia;GE;Asia;Georgiano;regional;hls;Sì;Sì;free;https://video.rionitv.com/hls/live2/rioni2.m3u8;publisher-native-decoded-3.3;;Diretta nel lettore nativo.
+de-ardalpha;ARD alpha;Germania;DE;;Tedesco;culture;hls;Sì;Sì;Non indicato;https://mcdn.br.de/br/fs/ard_alpha/hls/int/master.m3u8;;;
+world_de_b9520b210a3dd7;BR Fernsehen;Germania;DE;Europa;Tedesco;general;hls;No;Sì;free;https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8;;;Diretta HLS pubblica · br.de
+de-br-sued;BR Fernsehen · internazionale;Germania;DE;;Tedesco;regional;hls;Sì;Sì;Non indicato;https://mcdn.br.de/br/fs/bfs_sued/hls/int/master.m3u8;;;
+de-ard;Das Erste;Germania;DE;;Tedesco;general;hls;Sì;Sì;Non indicato;https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8;;;
+de-franken;Franken Fernsehen;Germania;DE;;Tedesco;regional;hls;Sì;Sì;Non indicato;https://stream03.welocal.stream/stream/fhd-frankenfernsehen_199261/ngrp:stream_all/playlist.m3u8;;;
+de-muenchen;münchen.tv;Germania;DE;;Tedesco;regional;hls;Sì;Sì;Non indicato;https://stream02.welocal.stream/stream/fhd-muenchentv_646215/ngrp:stream_all/playlist.m3u8;;;
+world_de_5211ae6feb5b9c;NDR Fernsehen;Germania;DE;Europa;Tedesco;general;hls;No;Sì;free;https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8;;;Diretta HLS pubblica · ndr.de
+de-ndr;NDR Fernsehen · internazionale;Germania;DE;;Tedesco;regional;hls;Sì;Sì;Non indicato;https://ndrint.akamaized.net/hls/live/2020766/ndr_int/master.m3u8;;;
+wt353-de-nordtv24;NordTV24;Germania;DE;;Tedesco;general;hls;Sì;Sì;free;https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8;;;Diretta nel lettore nativo.
+wt353-de-nrwision;NRWision;Germania;DE;;Tedesco;education;hls;Sì;Sì;free;https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8;;;Diretta nel lettore nativo.
+de-otv;Oberpfalz TV;Germania;DE;;Tedesco;regional;hls;Sì;Sì;Non indicato;https://stream04.welocal.stream/stream/fhd-otv_496277/ngrp:stream_all/playlist.m3u8;;;
+wt353-de-ok-kiel;OK Kiel;Germania;DE;;Tedesco;general;hls;Sì;Sì;free;https://live-cdn.oksh.de/play/hls/kieltv/index.m3u8;;;Diretta nel lettore nativo.
+de-tagesschau24;tagesschau24;Germania;DE;;Tedesco;news;hls;Sì;Sì;Non indicato;https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8;;;
+world_de_61c91cb26bbf35;TV Bozsike Hamburg HD;Germania;DE;Europa;Ungherese;music;hls;No;Sì;free;https://rtmp.radiobozsike.com/hls/stream1.m3u8;;;Diretta HLS pubblica · radiobozsike.com
+de-tva;TVA Ostbayern;Germania;DE;;Tedesco;regional;hls;Sì;Sì;Non indicato;https://stream02.welocal.stream/stream/fhd-tvaktuell_385673/ngrp:stream_all/playlist.m3u8;;;
+de-wdr;WDR Fernsehen;Germania;DE;;Tedesco;regional;hls;Sì;Sì;Non indicato;https://wdr-live.ard-mcdn.de/wdr/live/hls/int/master.m3u8;;;
+world_gh_45fac1f972a900;AP TV;Ghana;GH;Africa;Inglese;entertainment;hls;No;Sì;free;https://59nyqg8elwap-hls-live.5centscdn.com/APTV/85c20905211659d143febd7c32592ee0.sdp/playlist.m3u8;;;Diretta HLS pubblica · apmediagh.com
+wt355-gh-lixdof-tv;Lixdof TV;Ghana;GH;;Inglese;general;hls;Sì;Sì;free;https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+wt355-jm-mercy-truth-ministries-tv;Mercy & Truth Ministries TV;Giamaica;JM;;Inglese;faith;hls;Sì;Sì;free;https://angel.btbn.tv:5443/mtmtv/streams/live.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+nhk;NHK WORLD-JAPAN;Giappone;JP;Asia;Inglese;general;hls;Sì;Sì;free;https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8;;;Diretta nel lettore nativo.
+world_jo_af4adabda4198c;Altaghier TV;Giordania;JO;Asia;Arabo;news;hls;No;Sì;free;https://jmc-live.ercdn.net/altaghier/altaghier.m3u8;;;Diretta HLS pubblica · altaghier.tv
+world_jo_e03d7838071f1d;Amman TV;Giordania;JO;Asia;Arabo;general;hls;No;Sì;free;https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8;;;Diretta HLS pubblica · ammantv.net
+world_gr_6a37971e158e22;Acheloos TV;Grecia;GR;Europa;Greco;general;hls;No;Sì;free;https://acheloostv.streamings.gr/live/stream/index.m3u8;;;Diretta HLS pubblica · acheloostv.gr
+gr-action24;ACTION 24;Grecia;GR;Europa;Greco;news;hls;Sì;Sì;free;https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8;;"URL dalla pagina ufficiale; tre fotogrammi decodificati";Diretta nel lettore nativo.
+alpha;Alpha TV;Grecia;GR;Europa;Greco;general;hls;Sì;Sì;free;https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8;manifest+decoded-video-frames;;h264 854×480
+wt353-gr-astra-tv;Astra TV;Grecia;GR;;Greco;news;hls;Sì;Sì;free;https://server.gointernet.gr/live/livestream.m3u8;;;Diretta nel lettore nativo.
+gr-best-tv;BEST TV Πελοποννήσου;Grecia;GR;;Greco;news;hls;Sì;Sì;Non indicato;https://bestTV.siliconweb.com/bestTV/live_abr/playlist.m3u8;;;
+gr-center-tv;Center TV;Grecia;GR;;Greco;news;hls;Sì;Sì;Non indicato;https://eu1.streams.gr:8081/centertv/index.m3u8;;;
+gr-tvcreta;Creta TV;Grecia;GR;;Greco;news;hls;Sì;Sì;Non indicato;https://live.streams.ovh/tvcreta/tvcreta/playlist.m3u8;;;
+world_gr_d26e5553156e87;ENA Channel;Grecia;GR;Europa;Greco;general;hls;No;Sì;free;https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8;;;Diretta HLS pubblica · enachannel.gr
+world_gr_59e46cf8798626;Euro TV;Grecia;GR;Europa;Greco;news;hls;No;Sì;free;https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8;;;Diretta HLS pubblica · eurotv.gr
+gr-ionian;Ionian TV;Grecia;GR;;Greco;general;hls;Sì;Sì;Non indicato;https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8;;;
+gr-kontra;Kontra Channel;Grecia;GR;;Greco;news;hls;Sì;Sì;Non indicato;https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8;;;
+wt353-gr-mega-news;Mega News;Grecia;GR;;Greco;news;hls;Sì;Sì;free;https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8;;;Diretta nel lettore nativo.
+naftempo;Naftemporiki TV;Grecia;GR;Europa;Greco;economy;hls;Sì;Sì;free;https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8;manifest+decoded-video-frames;;h264 480×576
+gr-opentv;OPEN TV;Grecia;GR;Europa;Greco;general;hls;Sì;Sì;free;https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8;;"Tre fotogrammi decodificati; CDN dell’emittente";Diretta nel lettore nativo.
+gr-pella;Pella TV;Grecia;GR;;Greco;general;hls;Sì;Sì;Non indicato;https://video.streams.ovh:1936/pellatv/pellatv/playlist.m3u8;;;
+skaitv;SKAI;Grecia;GR;Europa;Greco;general;hls;Sì;Sì;free;https://skai-live.siliconweb.com/media/cambria4/index.m3u8;manifest+decoded-video-frames;;h264 1024×576
+gr-star;Star Channel;Grecia;GR;Europa;Greco;general;hls;Sì;Sì;free;https://livestar.siliconweb.com/media/star4/star4.m3u8;;3 fotogrammi decodificati;Diretta nel lettore nativo.
+world_gr_b7ae8963d84874;TRT;Grecia;GR;Europa;Greco;news;hls;No;Sì;free;https://av.hellasnet.tv/rst/trt/main_stream.m3u8;;;Diretta HLS pubblica · trttv.gr
+gr-tv100;TV100 Θεσσαλονίκη;Grecia;GR;Europa;Greco;regional;hls;Sì;Sì;free;https://gwebstream.net/hls/master.m3u8;;3 fotogrammi decodificati;Diretta nel lettore nativo.
+gr-aigaio;Αιγαίο TV;Grecia;GR;;Greco;general;hls;Sì;Sì;Non indicato;https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8;;;
+gr-crete;Κρήτη TV;Grecia;GR;Europa;Greco;regional;hls;Sì;Sì;free;https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8;;3 fotogrammi decodificati;Diretta nel lettore nativo.
+gr-nea-crete;Νέα Τηλεόραση Κρήτης;Grecia;GR;;Greco;general;hls;Sì;Sì;Non indicato;https://live.neatv.gr:8888/hls/neatv_mid/index.m3u8;;;
+world_gp_473770953a44b6;ETV;Guadalupa;GP;Nord America;Francese;general;hls;No;Sì;free;https://edge12.vedge.infomaniak.com/livecast/ik:etvgp/manifest.m3u8;;;Diretta HLS pubblica · etv.gp
+world_gp_9403bf8aaf041e;Madras FM TV;Guadalupa;GP;Nord America;Francese;music;hls;No;Sì;free;https://edge12.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8;;;Diretta HLS pubblica · madrasfm.tv
+world_gp_46ac841cd05950;RHT Guadeloupe;Guadalupa;GP;Nord America;Francese;music;hls;No;Sì;free;https://edge12.vedge.infomaniak.com/livecast/ik:livehautetension/manifest.m3u8;;;Diretta HLS pubblica · rhtguadeloupe.fr
+world_gu_f2153c5a9d0253;ThePOINT;Guam;GU;Oceania;Inglese;news;hls;No;Sì;free;https://live2.tensila.com/kusg-v-1.choice/hls/master.m3u8;;;Diretta HLS pubblica · thepoint.gu
+world_gt_4524fe28830590;Canal 13 Chiquimula;Guatemala;GT;Nord America;Spagnolo;general;hls;No;Sì;free;https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8;;;Diretta HLS pubblica · tl.com.gt
+gt-canal3;Canal 3 · Guatemala;Guatemala;GT;;Spagnolo;general;hls;Sì;Sì;free;https://ddycmnicl95kp.cloudfront.net/live/i8bocdjcqa5r/master.m3u8;;;Diretta nel lettore nativo.
+gt-canal7;Canal 7 · Guatemala;Guatemala;GT;;Spagnolo;general;hls;Sì;Sì;free;https://ddycmnicl95kp.cloudfront.net/live/hm8maie2jnn2/master.m3u8;;;Diretta nel lettore nativo.
+wt354-gt-guatevision;Guatevisión;Guatemala;GT;;Spagnolo;general;hls;Sì;Sì;free;https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8;;;Lettore nativo
+gt-tn23;TN23 · Todo Noticias;Guatemala;GT;;Spagnolo;news;hls;Sì;Sì;free;https://ddycmnicl95kp.cloudfront.net/live/by1ualyjwslr/master.m3u8;;;Diretta nel lettore nativo.
+wt353-gn-gmd-tv;GMD TV;Guinea;GN;;Francese;general;hls;Sì;Sì;free;https://srv1964792.hstgr.cloud/tv/index.m3u8;;;Diretta nel lettore nativo.
+world_gn_e4b05747ce7058;Kaback TV;Guinea;GN;Africa;Francese;general;hls;No;Sì;free;https://broadlio.com/hls/tv/kaback-tv.m3u8;;;Diretta HLS pubblica · kabacktv.com
+world_gn_21331e0a3572b4;Kalac TV;Guinea;GN;Africa;Francese;general;hls;No;Sì;free;https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8;;;Diretta HLS pubblica · espacetvguinee.info
+wt353-gq-soltv;SolTV;Guinea Equatoriale;GQ;;Spagnolo;entertainment;hls;Sì;Sì;free;https://stream.solmediaeg.com/soltv/soltv.m3u8;;;Diretta nel lettore nativo.
+world_gf_ddc57847ff7779;Tele Peyi;Guyana Francese;GF;Sud America;Francese;general;hls;No;Sì;free;https://edge20.vedge.infomaniak.com/livecast/ik:33dm06/manifest.m3u8;;;Diretta HLS pubblica · peyiguyane.com
+wt355-ht-tele-4veh;Télé 4VEH;Haiti;HT;;Creolo haitiano;faith;hls;Sì;Sì;free;https://uni01rtmp.tulix.tv/4vehtv/4vehtv-firetv/playlist.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_hn_51f3c17aa57016;AZA TV HD;Honduras;HN;Nord America;Spagnolo;general;hls;No;Sì;free;https://novacasthd.com/hls/azatvhn/index.m3u8;;;Diretta HLS pubblica · azatvhdhn.com
+world_hn_f282910ce3cd73;Buendia TV;Honduras;HN;Nord America;Spagnolo;news;hls;No;Sì;free;https://novacasthd.com/hls/buendiamundo/index.m3u8;;;Diretta HLS pubblica · btvhn.com
+wt353-hn-icn-digital;ICN Digital;Honduras;HN;;Spagnolo;news;hls;Sì;Sì;free;https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8;;;Diretta nel lettore nativo.
+world_hn_441a57ba892f4e;RCV TV;Honduras;HN;Nord America;Spagnolo;news;hls;No;Sì;free;https://59d39900ebfb8.streamlock.net/rcv/rcv/playlist.m3u8;;;Diretta HLS pubblica · rcv.hn
+wt354-hn-rsv-honduras;RSV Honduras;Honduras;HN;;Spagnolo;general;hls;Sì;Sì;free;https://stmv2.srvif.com/rsvhonduras/rsvhonduras/playlist.m3u8;;;Lettore nativo
+wt354-hn-teleceiba;Teleceiba;Honduras;HN;;Spagnolo;regional;hls;Sì;Sì;free;https://teleceiba.com/stream/tlcb720.m3u8;;;Lettore nativo
+world_hk_bf9596b00a48f3;KIX;Hong Kong;HK;Asia;Inglese;entertainment;hls;No;Sì;free;https://freem3u.xyz/api/live/play.m3u8?vid=9901;;;Diretta HLS pubblica · kix-tv.com
+world_hk_843d2b722752ad;NewsWorld;Hong Kong;HK;Asia;Inglese;news;hls;No;Sì;free;https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8;;;Diretta HLS pubblica · lightninginternational.net
+world_hk_835944fecf7916;Pet Club TV;Hong Kong;HK;Asia;Cantonese;entertainment;hls;No;Sì;free;https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8;;;Diretta HLS pubblica · lightninginternational.net
+aajtak;Aaj Tak;India;IN;Asia;Hindi;news;hls;Sì;Sì;free;https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8;;;Diretta nel lettore nativo.
+world_in_443fe424882dec;Alankar TV;India;IN;Asia;Odia;entertainment;hls;No;Sì;free;https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8;;;Diretta HLS pubblica · tarangplus.in
+wt353-in-gs-tv;GS TV;India;IN;;Gujarati;news;hls;Sì;Sì;free;https://cdnplay.peanutsquare.com/560828843292539228453915.m3u8;;;Diretta nel lettore nativo.
+wt353-in-hare-krsna-tv;Hare Krsna TV;India;IN;;Hindi;faith;hls;Sì;Sì;free;https://zenga.hk.harekrsnatv.com/harekrsna/tv/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-in-harvest-tv;Harvest TV;India;IN;;Malayalam;faith;hls;Sì;Sì;free;https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvesttvlive1/bbb19eae240ec100af921d511efc86a0.sdp/index.m3u8;;;Diretta nel lettore nativo.
+wt353-in-hindi-khabar;Hindi Khabar;India;IN;;Hindi;news;hls;Sì;Sì;free;https://stream.ottlive.co.in/hindikhabar/index.m3u8;;;Diretta nel lettore nativo.
+wt353-in-ibc-24;IBC 24;India;IN;;Hindi;news;hls;Sì;Sì;free;https://ott-prasar.ibc24.in/livestream.m3u8;;;Diretta nel lettore nativo.
+wt353-in-inh-24x7;INH 24x7;India;IN;;Hindi;news;hls;Sì;Sì;free;https://7epd6o8edk9b-hls-live.wmncdn.net/inh24/live.stream/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-in-m-nadu-tv;M Nadu TV;India;IN;;Tamil;news;hls;Sì;Sì;free;https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8;;;Diretta nel lettore nativo.
+ndtvindia;NDTV India;India;IN;Asia;Hindi;news;hls;Sì;Sì;free;https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8;;;Diretta nel lettore nativo.
+in-ndtv-marathi;NDTV Marathi;India;IN;;Marathi;news;hls;Sì;Sì;free;https://web-ndtv-marathi.akamaized.net/hls/live/2110470/ndtvmarathi/master_1.m3u8;;;Diretta nel lettore nativo.
+in-ndtv-profit;NDTV Profit;India;IN;;Inglese;economy;hls;Sì;Sì;free;https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/chunklist_5.m3u8;;;Diretta nel lettore nativo.
+in-ndtv-world-uk;NDTV World · Edizione UK;India;IN;;Inglese;news;hls;Sì;Sì;free;https://web-ndtv24x7-uk.akamaized.net/hls/live/2109290/ndtv24x7uk/master.m3u8;;;Diretta nel lettore nativo.
+wt353-in-news-marathi-24x7;News Marathi 24x7;India;IN;;Marathi;news;hls;Sì;Sì;free;https://live1.ottlive.co.in/newsmarathi/newsmarathi/index.m3u8;;;Diretta nel lettore nativo.
+wt353-in-news9live;News9Live;India;IN;;Inglese;news;hls;Sì;Sì;free;https://amg01106-amg01106c3-amgplt0844.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01106-amg01106c3-amgplt0844/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-in-oli-tv;Oli TV;India;IN;;Tamil;entertainment;hls;Sì;Sì;free;https://hlslive.olidigital.in/olitv/olitv/index.m3u8;;;Diretta nel lettore nativo.
+world_in_dcd4763b453811;Prag News;India;IN;Asia;Assamese;news;hls;No;Sì;free;https://hls.pragnews.com/master.m3u8;;;Diretta HLS pubblica · pragnews.com
+wt353-in-prarthana-life;Prarthana Life;India;IN;;Odia;general;hls;Sì;Sì;free;https://livetv.tarangplus.in/prarthana-origin/live/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-in-tarang-music;Tarang Music;India;IN;;Odia;music;hls;Sì;Sì;free;https://livetv.tarangplus.in/tarangmusic-origin/live/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-in-tarang-tv;Tarang TV;India;IN;;Odia;entertainment;hls;Sì;Sì;free;https://livetv.tarangplus.in/tarangtv-origin/live/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-in-vyas-channel;Vyas Channel;India;IN;;Inglese;education;hls;Sì;Sì;free;https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8;;;Diretta nel lettore nativo.
+world_in_f3324988dca889;Wayanad Vision;India;IN;Asia;Malayalam;general;hls;No;Sì;free;https://online.wayanadvision.in/hls/wayanadvision.m3u8;;;Diretta HLS pubblica · wayanadvision.in
+wt353-in-zb-bhakti;ZB Bhakti;India;IN;;Bengalese;faith;hls;Sì;Sì;free;https://server.zillarbarta.com/zbbhakti/index.m3u8;;;Diretta nel lettore nativo.
+world_in_36c2765ef093d6;ZB Cartoon;India;IN;Asia;Bengalese;kids;hls;No;Sì;free;https://server.zillarbarta.com/zbcatun/video.m3u8;;;Diretta HLS pubblica · zillarbarta.com
+world_in_01e6c882a04f74;ZB Cinema;India;IN;Asia;Bengalese;entertainment;hls;No;Sì;free;https://server.zillarbarta.com/ZBCINEMA/index.m3u8;;;Diretta HLS pubblica · zillarbarta.com
+wt353-in-zb-music;ZB Music;India;IN;;Bengalese;music;hls;Sì;Sì;free;https://server.zillarbarta.com/zbmusic/index.m3u8;;;Diretta nel lettore nativo.
+wt353-in-zillarbarta-news;ZillarBarta News;India;IN;;Bengalese;news;hls;Sì;Sì;free;https://server.zillarbarta.com/zillarbarta/index.m3u8;;;Diretta nel lettore nativo.
+wt353-id-salira-tv;Salira TV;Indonesia;ID;;Indonesiano;culture;hls;Sì;Sì;free;https://live.salira.tv/p/3870/hybrid/play.m3u8;;;Diretta nel lettore nativo.
+wt353-id-tvri;TVRI;Indonesia;ID;;Indonesiano;general;hls;Sì;Sì;free;https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8;;;Diretta nel lettore nativo.
+skynews;Sky News;Inghilterra;GB-ENG;Europa;Inglese;news;hls;Sì;Sì;free;https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991ed59ac7790b61cc065c9aabd/prod-gb-lin-skynews-hls-25-web/master.m3u8?ads.cdn=https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com&ads.csid=sitesection:SkyNews:Web&manifest.mthost=7a38d30e7dd84cd0872ab4f691c38f58&manifest.region=mediatailor.eu-west-1.amazonaws.com;manifest+video-segment;;Diretta all-news di Sky nel Regno Unito.
+world_ir_a1cae7a6aa62dd;247 Box TV;Iran;IR;Asia;Persiano;entertainment;hls;No;Sì;free;https://hls.247box.live/hls/stream.m3u8;;;Diretta HLS pubblica · 247box.live
+world_ir_2e6dbabc9eb1f5;Abadan TV;Iran;IR;Asia;Persiano;general;hls;No;Sì;free;https://ncdn.telewebion.ir/abadan/live/playlist.m3u8;;;Diretta HLS pubblica · abadan.irib.ir
+world_ir_c72e59f6d72e86;IRINN;Iran;IR;Asia;Persiano;news;hls;No;Sì;free;https://ncdn.telewebion.ir/irinn/live/playlist.m3u8;;;Diretta HLS pubblica · irinn.ir
+wt353-ir-oxir-tv;OXIR TV;Iran;IR;;Persiano;entertainment;hls;Sì;Sì;free;https://hls.oxir.live/hls/stream.m3u8;;;Diretta nel lettore nativo.
+world_ir_a8d0696f43b723;Press TV;Iran;IR;Asia;Inglese;news;hls;No;Sì;free;https://live.presstv.co.uk/hls/presstv.m3u8;;;Diretta HLS pubblica · presstv.ir
+wt353-ir-yourtime-tv;YourTime TV;Iran;IR;;Persiano;entertainment;hls;Sì;Sì;free;https://live.yourtime.tv/hls/stream.m3u8;;;Diretta nel lettore nativo.
+world_iq_01c44916ec5682;Al Iraqia News;Iraq;IQ;Asia;Arabo;news;hls;No;Sì;free;https://imn-live.esite-lab.com/hls/iraqia-news.m3u8;;;Diretta HLS pubblica · imn.iq
+world_iq_20f835eecaada3;Al Sharqiya News;Iraq;IQ;Asia;Arabo;news;hls;No;Sì;free;https://indexforce.com/newshighres/mystream/playlist.m3u8;;;Diretta HLS pubblica · alsharqiya.com
+wt353-iq-alawla-tv;Alawla TV;Iraq;IQ;;Arabo;general;hls;Sì;Sì;free;https://live.alawla.tv/hls/stream.m3u8;;;Diretta nel lettore nativo.
+world_iq_35b3e0ec196b1d;Channel8;Iraq;IQ;Asia;Curdo;news;hls;No;Sì;free;https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8;;;Diretta HLS pubblica · channel8.com
+wt353-iq-rudaw-tv;Rudaw TV;Iraq;IQ;;Curdo;news;hls;Sì;Sì;free;https://live.rudaw.net/hls/rudaw-tv/master.m3u8;;;Diretta nel lettore nativo.
+wt353-iq-samarra-tv;Samarra TV;Iraq;IQ;;Arabo;general;hls;Sì;Sì;free;https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-iq-shams-tv;Shams TV;Iraq;IQ;;Arabo;news;hls;Sì;Sì;free;https://stream.shams.tv/hls/stream.m3u8;;;Diretta nel lettore nativo.
+is-ruv;RÚV (versione internazionale);Islanda;IS;;Islandese;general;hls;Sì;Sì;Non indicato;https://ruv-web-live.akamaized.net/streymi/ruverl/ruverl.m3u8;;;
+is-ruv2;RÚV 2;Islanda;IS;;Islandese;general;hls;Sì;Sì;Non indicato;https://ruvlive.akamaized.net/out/v1/2ff7673de40f419fa5164498fae89089/index.m3u8;;;
+is-visir;Vísir;Islanda;IS;;Islandese;news;hls;Sì;Sì;Non indicato;https://live.visir.is/hls-live/visir.smil/playlist.m3u8;;;
+fo-kvf;Kringvarp Føroya;Isole Fær Øer;FO;;Faroese;general;hls;Sì;Sì;Non indicato;https://play.kringvarp.fo/redirect/uttanlands/_definst_/smil:uttanlands.smil?type=m3u8;;;
+world_il_c718e8a4109e13;5Plus;Israele;IL;Asia;Ebraico;sports;hls;No;Sì;free;https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8;;;Diretta HLS pubblica · sport5.co.il
+world_il_00d0d3e9112e6b;Channel 9;Israele;IL;Asia;Russo;news;hls;No;Sì;free;https://contact.gostreaming.tv/Con-11/index.m3u8;;;Diretta HLS pubblica · 9tv.co.il
+world_il_72b2cccb61ac3f;i24NEWS Arabic;Israele;IL;Asia;Arabo;news;hls;No;Sì;free;https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8;;;Diretta HLS pubblica · i24news.tv
+wt353-il-i24news-english-world;i24NEWS English World;Israele;IL;;Inglese;news;hls;Sì;Sì;free;https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8;;;Diretta nel lettore nativo.
+wt353-il-i24news-french;i24NEWS French;Israele;IL;;Francese;news;hls;Sì;Sì;free;https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8;;;Diretta nel lettore nativo.
+wt353-il-i24news-hebrew;i24NEWS Hebrew;Israele;IL;;Ebraico;news;hls;Sì;Sì;free;https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8;;;Diretta nel lettore nativo.
+world_il_c25fa2a677a542;Kan Educational;Israele;IL;Asia;Ebraico;education;hls;No;Sì;free;https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8;;;Diretta HLS pubblica · kankids.org.il
+wt353-il-patefona-tv;Patefona TV;Israele;IL;;Inglese;culture;hls;Sì;Sì;free;https://tv.patefona.com/tv/live.m3u8;;;Diretta nel lettore nativo.
+world_kz_3346eaceb522c7;Abai TV;Kazakistan;KZ;Asia;Kazako;culture;hls;No;Sì;free;https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8;;;Diretta HLS pubblica · abaitv.kz
+wt355-kz-ulytau;Ulytau;Kazakistan;KZ;;Kazako;general;hls;Sì;Sì;free;https://ulytau.tv/hls/master.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_ke_07054db3af5e09;Inooro TV;Kenya;KE;Africa;Inglese;general;hls;No;Sì;free;https://live-onesignal.royalmedia.co.ke/live/T-MxRsFebq6zx7k2QFMbLw.m3u8;;;Diretta HLS pubblica · citizen.digital
+world_ke_f0d56acf87aead;K24;Kenya;KE;Africa;Inglese;general;hls;No;Sì;free;https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8;;;Diretta HLS pubblica · k24tv.co.ke
+world_ke_caeec3e0d03fd6;Kameme TV;Kenya;KE;Africa;Inglese;general;hls;No;Sì;free;https://kamemetv.co.ke/hls/ktv.m3u8;;;Diretta HLS pubblica · kamemetv.co.ke
+wt353-ke-ppp-tv;PPP TV;Kenya;KE;;Inglese;general;hls;Sì;Sì;free;https://video.pppfan.com/hls/master.m3u8;;;Diretta nel lettore nativo.
+kg-utrk;UTRK · Diretta;Kirghizistan;KG;Asia;Kirghiso;general;hls;Sì;Sì;free;https://stream.utrk.kg/tv/utrk2026/playlist.m3u8;publisher-native-decoded-3.3;;Palinsesto generalista della televisione pubblica kirghisa
+world_xk_b4dcb98265ed74;Kohavision;Kosovo;XK;Europa;Albanese;news;hls;No;Sì;free;https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/tracks-v4a1/mono.m3u8;;;Diretta HLS pubblica · koha.net
+xk-rtk3;RTK 3;Kosovo;XK;;Albanese;news;hls;Sì;Sì;free;https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk3/index.m3u8;;;Diretta nel lettore nativo.
+world_kw_7fb458c5729f08;KTV 1;Kuwait;KW;Asia;Arabo;general;hls;No;Sì;free;https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8;;;Diretta HLS pubblica · media.gov.kw
+world_kw_9ebc4e51a7268c;KTV 2;Kuwait;KW;Asia;Inglese;culture;hls;No;Sì;free;https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8;;;Diretta HLS pubblica · media.gov.kw
+world_kw_2c21e785fd6eec;KTV Arabe;Kuwait;KW;Asia;Arabo;culture;hls;No;Sì;free;https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8;;;Diretta HLS pubblica · media.gov.kw
+world_kw_a89e42fee21898;KTV News;Kuwait;KW;Asia;Arabo;news;hls;No;Sì;free;https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8;;;Diretta HLS pubblica · media.gov.kw
+lv-ltv1-pasaule;LTV1 · Pasaule;Lettonia;LV;;Lettone;general;hls;Sì;Sì;free;https://lsm.eu.cdns-redge.media/livehls/o2/lsm-live/live/ltv1_pasaule/live.livx/playlist.m3u8;;;Diretta nel lettore nativo.
+world_lv_8616478a16b8d7;Radio SWH TV;Lettonia;LV;Europa;Lettone;music;hls;No;Sì;free;https://00ff00.latnet.media/edge/swh_tv.smil/playlist.m3u8;;;Diretta HLS pubblica · play.radioswh.lv
+world_lb_4569c9b00fc4bf;Al Jadeed;Libano;LB;Asia;Arabo;general;hls;No;Sì;free;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_jadeed/live.livx/playlist.m3u8;;;Diretta HLS pubblica · aljadeed.tv
+world_lb_d810c0872b278b;Palestine Al Yawm;Libano;LB;Asia;Arabo;news;hls;No;Sì;free;https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8;;;Diretta HLS pubblica · paltodaytv.com
+world_lb_0ee128752a4fb8;Red TV Lebanon;Libano;LB;Asia;Arabo;news;hls;No;Sì;free;https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8;;;Diretta HLS pubblica · redtvlebanon.com
+world_lb_6f92508e7aba7b;Voice of Lebanon;Libano;LB;Asia;Arabo;news;hls;No;Sì;free;https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8;;;Diretta HLS pubblica · vdl.me
+wt353-ly-al-masar-tv;Al Masar TV;Libia;LY;;Arabo;news;hls;Sì;Sì;free;https://starmenajo.com/hls/almasar/index.m3u8;;;Diretta nel lettore nativo.
+world_lt_9229fdfa726090;Delfi TV;Lituania;LT;Europa;Estone;general;hls;No;Sì;free;https://s1.dcdn.lt/live/televizija/playlist.m3u8;;;Diretta HLS pubblica · delfi.lt
+lt-lrtlituanica;LRT Lituanica;Lituania;LT;Europa;Lituano;general;hls;Sì;Sì;free;https://stream-live.lrt.lt/lituanica/master.m3u8;publisher-native-decoded-3.3;;Canale internazionale della TV pubblica lituana
+world_lt_9df6105edbfdff;M-1;Lituania;LT;Europa;Lituano;music;hls;No;Sì;free;https://m-1.data.lt/m-1/smil:m-1.smil/playlist.m3u8;;;Diretta HLS pubblica · m-1.fm
+world_lu_6def57d7e145dc;Dudelange TV;Lussemburgo;LU;Europa;Lussemburghese;general;hls;No;Sì;free;https://streamer20.multimedia.blue/Eltrona/DudelangeTV/playlist.m3u8;;;Diretta HLS pubblica · dudelange.lu
+wt353-lu-eldo-tv;eldo.TV;Lussemburgo;LU;;Lussemburghese;entertainment;hls;Sì;Sì;free;https://stream.eldo.lu/data/live/tele/eldotv/1080p.m3u8;;;Diretta nel lettore nativo.
+wt353-lu-luxembourg-global-radio-tv;Luxembourg Global Radio TV;Lussemburgo;LU;;Inglese;entertainment;hls;Sì;Sì;free;https://stream.globalradio.lu/lgr/index.m3u8;;;Diretta nel lettore nativo.
+world_lu_ddc3c327e0bf76;MierschTV;Lussemburgo;LU;Europa;Lussemburghese;general;hls;No;Sì;free;https://streamer20.multimedia.blue/Post/MerschTV_IPTV/playlist.m3u8;;;Diretta HLS pubblica · mersch.tv
+world_lu_354a93ad4f3ca4;RTL Tele Letzebuerg;Lussemburgo;LU;Europa;Lussemburghese;general;hls;No;Sì;free;https://live-edge.rtl.lu/channel1/smil:channel1/playlist.m3u8;;;Diretta HLS pubblica · rtl.lu
+world_lu_906dfda67634e6;RTL9;Lussemburgo;LU;Europa;Francese;entertainment;hls;No;Sì;free;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8;;;Diretta HLS pubblica · rtl9.com
+mk-folk-tv;Folk TV;Macedonia del Nord;MK;;Macedone;music;hls;Sì;Sì;free;https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8;;;Diretta nel lettore nativo.
+mk-kanal8;Kanal 8;Macedonia del Nord;MK;;Macedone;regional;hls;Sì;Sì;free;https://tv.kanal8.mk/live/kanal8.m3u8;;;Diretta nel lettore nativo.
+world_mw_52144f7f2dfa62;Mpira TV;Malawi;MW;Africa;Inglese;sports;hls;No;Sì;free;https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8;;;Diretta HLS pubblica · fam.mw
+world_my_0420c7ae3a53ad;Maah TV;Malaysia;MY;Asia;Persiano;entertainment;hls;No;Sì;free;https://hls.maahtv.live/hls/stream.m3u8;;;Diretta HLS pubblica · maahtv.com
+world_mv_8df86b42b539f7;Channel 13;Maldive;MV;Asia;Divehi;general;hls;No;Sì;free;https://sunplay-cdn.bitratelabs.com/live/local-channel-fhd/ch13-28754fda0a7f338e8fccfe7206ab9be8_1080p/index.m3u8;;;Diretta HLS pubblica · theyranews.com
+world_mv_36abc5dccbe973;MMTV;Maldive;MV;Asia;Inglese;general;hls;No;Sì;free;https://sendlive.online/hls/mmtv.m3u8;;;Diretta HLS pubblica · mmtv.mv
+wt353-mv-tv-maldives;TV Maldives;Maldive;MV;;Divehi;general;hls;Sì;Sì;free;https://lana.psm.mv/live/tvm.m3u8;;;Diretta nel lettore nativo.
+world_mv_770a232ed2beb3;VTV;Maldive;MV;Asia;Divehi;news;hls;No;Sì;free;https://sunplay-cdn.bitratelabs.com/live/local-channel/vtv-7a0f24809c234ea78d972b1f336ac1b9/index.m3u8;;;Diretta HLS pubblica · vnews.mv
+wt355-ml-meie-tv;MEIE TV;Mali;ML;;Francese;faith;hls;Sì;Sì;free;https://meietv.eglisemeiemali.org/hls/meie.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_mt_0f25f8087922fd;Med.TV;Malta;MT;Europa;Inglese;culture;hls;No;Sì;free;https://med-tv-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-medtv-1-restreaming/bitok/eyJzdGlkIjoiMGUzYjU2OWQtYTY3NC00ZDQxLThmZmMtNjA2NWU5YzMwNTViIiwibWt0IjoiaXQiLCJjaCI6IjUiLCJwdGYiOjV9/hls/main.m3u8;;;Diretta HLS pubblica · med.tv
+mt-one-tv;ONE TV;Malta;MT;;Maltese;general;hls;Sì;Sì;free;https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8;;;Diretta nel lettore nativo.
+world_ma_0432519a36065e;2M Monde;Marocco;MA;Africa;Arabo;general;hls;No;Sì;free;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8;;;Diretta HLS pubblica · 2m.ma
+world_ma_9d6159994ba111;Chada TV;Marocco;MA;Africa;Arabo;general;hls;No;Sì;free;https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8;;;Diretta HLS pubblica · chadatv.com
+wt355-ma-medi1tv-arabic;MEDI1TV Arabic;Marocco;MA;;Arabo;news;hls;Sì;Sì;free;https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_ma_bfb0b46d8bd48e;StoryChannel TV;Marocco;MA;Africa;Francese;culture;hls;No;Sì;free;https://136044159.r.cdnsun.net/storychannel.m3u8;;;Diretta HLS pubblica · storychannel.tv
+wt353-mq-zitata-tv;Zitata TV;Martinica;MQ;;Francese;general;hls;Sì;Sì;free;https://live.zitata.tv/direct-hls/playlist.m3u8;;;Diretta nel lettore nativo.
+once;Canal Once México;Messico;MX;Nord America;Spagnolo;education;hls;Sì;Sì;free;https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8;manifest+video-segment;;Segnale pubblico principale del Canal Once (IPN).
+world_mx_e7e53a2d96c508;GikTVMX;Messico;MX;Nord America;Spagnolo;culture;hls;No;Sì;free;https://pistream.ddns.net/hls/stream.m3u8;;;Diretta HLS pubblica · giktvmx.g3radio.mx
+world_mx_87788352d03d2c;ILCE Canal 15 Summa Saberes;Messico;MX;Nord America;Spagnolo;education;hls;No;Sì;free;https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8;;;Diretta HLS pubblica · ilce.edu.mx
+oncedigital;Once.3;Messico;MX;Nord America;Spagnolo;culture;hls;Sì;Sì;free;https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8;manifest+video-segment;;Segnale digitale pubblico del Canal Once.
+world_mx_875fbffd0ac4fc;PSN Canal 45.2;Messico;MX;Nord America;Spagnolo;news;hls;No;Sì;free;https://srspsn2.live/live/livestream.m3u8;;;Diretta HLS pubblica · psn.si
+wt353-mx-tv-buap;TV BUAP;Messico;MX;;Spagnolo;education;hls;Sì;Sì;free;https://tvenvivo.buap.mx/livestream/stream/index.m3u8;;;Diretta nel lettore nativo.
+wt353-md-agro-tv-moldova;Agro TV Moldova;Moldavia;MD;;Rumeno;culture;hls;Sì;Sì;free;https://live.agrotv.md/hls/agrotv/index.m3u8;;;Diretta nel lettore nativo.
+wt353-md-busuioc-tv;Busuioc TV;Moldavia;MD;;Rumeno;music;hls;Sì;Sì;free;https://live.busuioctv.md/hls/busuioctv/index.m3u8;;;Diretta nel lettore nativo.
+wt353-md-moldova-1;Moldova 1;Moldavia;MD;;Rumeno;general;hls;Sì;Sì;free;https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8;;;Diretta nel lettore nativo.
+wt353-md-moldova-2;Moldova 2;Moldavia;MD;;Rumeno;general;hls;Sì;Sì;free;https://v0.trm.md/static/streaming-playlists/hls/d5fafab0-9c37-4746-9e7a-b2d6c0427015/master.m3u8;;;Diretta nel lettore nativo.
+world_md_8abfe34c0436a6;Moldova TV;Moldavia;MD;Europa;Rumeno;general;hls;No;Sì;free;https://moldovatv.ro/live-tv/live.m3u8;;;Diretta HLS pubblica · moldovatv.ro
+md-privesc;Privesc.Eu TV;Moldavia;MD;Europa;Rumeno;government;hls;Sì;Sì;free;https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8;publisher-native-decoded-3.3;;Diretta nel lettore nativo.
+world_md_cbbac2a36858db;Realitatea TV;Moldavia;MD;Europa;Rumeno;news;hls;No;Sì;free;https://realitatealive.md/tv/rlive.m3u8;;;Diretta HLS pubblica · realitatea.md
+world_md_4b7ff51866d9f6;UNU TV;Moldavia;MD;Europa;Rumeno;news;hls;No;Sì;free;https://live.unutv.md/hls/unutv/index.m3u8;;;Diretta HLS pubblica · unutv.md
+world_md_90e4882c27150d;Vocea Basarabiei TV;Moldavia;MD;Europa;Rumeno;general;hls;No;Sì;free;https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8;;;Diretta HLS pubblica · voceabasarabiei.md
+wt353-mc-monaco-info;Monaco Info;Monaco;MC;;Francese;news;hls;Sì;Sì;free;https://webtv.monacoinfo.com/live/prod/index.m3u8;;;Diretta nel lettore nativo.
+world_mc_927c4662bd832d;Superyacht TV;Monaco;MC;Europa;Inglese;entertainment;hls;No;Sì;free;https://sy.wns.live/hls/stream.m3u8;;;Diretta HLS pubblica · superyacht.tv
+world_mc_c7efaf35da0967;TV Monaco;Monaco;MC;Europa;Francese;general;hls;No;Sì;free;https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8;;;Diretta HLS pubblica · tvmonaco.com
+mn-one;MNB 1;Mongolia;MN;Asia;Mongolo;general;hls;Sì;Sì;free;https://live.mnb.mn/hls/mnb.stream.m3u8;publisher-native-decoded-3.3;;Diretta nel lettore nativo.
+mn-family;MNB Family;Mongolia;MN;Asia;Mongolo;general;hls;Sì;Sì;free;https://live.mnb.mn/hls/mnb_family.stream.m3u8;publisher-native-decoded-3.3;;Diretta nel lettore nativo.
+mn-news;MNB Mongoliin Medee;Mongolia;MN;Asia;Mongolo;news;hls;Sì;Sì;free;https://live.mnb.mn/hls/mn2.stream.m3u8;publisher-native-decoded-3.3;;Diretta nel lettore nativo.
+mn-sport;MNB Sport;Mongolia;MN;Asia;Mongolo;sports;hls;Sì;Sì;free;https://live.mnb.mn/hls/mnb_sport.stream.m3u8;publisher-native-decoded-3.3;;Diretta nel lettore nativo.
+mn-world;MNB World;Mongolia;MN;Asia;Inglese;general;hls;Sì;Sì;free;https://live.mnb.mn/hls/mnb_world.stream.m3u8;publisher-native-decoded-3.3;;Diretta nel lettore nativo.
+me-tv-niksic;TV Nikšić;Montenegro;ME;;Montenegrino;regional;hls;Sì;Sì;free;https://tv.rtv-niksic.me/hls/stream.m3u8;;;Diretta nel lettore nativo.
+world_mz_592436a3dfc230;Televisao Academica;Mozambico;MZ;Africa;Portoghese;education;hls;No;Sì;free;https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8;;;Diretta HLS pubblica · rtvam.co.mz
+tvmmz;Televisão de Moçambique;Mozambico;MZ;Africa;Portoghese;general;hls;Sì;Sì;free;https://stream.tvm.co.mz/hls/tvm/playlist.m3u8;manifest+decoded-video-frames;;"H.264 1920×1080; sorgente pubblica sul dominio TVM"
+mz-tvm-internacional;TVM Internacional;Mozambico;MZ;Africa;Portoghese;general;hls;Sì;Sì;free;https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8;;"URL rete TVM ufficiale; 12 fotogrammi decodificati";Diretta nel lettore nativo.
+wt355-na-tjil-tv;Tjil TV;Namibia;NA;;Inglese;music;hls;Sì;Sì;free;https://hls-1zdhtxpm-livepush.akamaized.net/live_cdn/nsM12Xw0C1xXdJ/em0Wx71z-ec6EWJb/rewind-3600.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+wt355-np-divya-darshan-tv;Divya Darshan TV;Nepal;NP;;Nepalese;faith;hls;Sì;Sì;free;https://live.divyadarshantv.com/hls/0/stream.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_np_727f4dd639964f;TV Today Janakpur;Nepal;NP;Asia;Nepalese;entertainment;hls;No;Sì;free;https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8;;;Diretta HLS pubblica · ejanakpurtoday.com
+wt354-ni-canal-10;Canal 10;Nicaragua;NI;;Spagnolo;general;hls;Sì;Sì;free;https://ddycmnicl95kp.cloudfront.net/live/ja5k3h31wv9r/master.m3u8;;;Lettore nativo
+world_ni_cff68652d968c0;TN8;Nicaragua;NI;Nord America;Spagnolo;general;hls;No;Sì;free;https://streamingcws30.com/tn8/videotn8/playlist.m3u8;;;Diretta HLS pubblica · tn8.ni
+wt354-ne-tal-tv;TAL TV;Niger;NE;;Francese;general;hls;Sì;Sì;free;https://mediaserver1.castpin.com/hls/taltv/index.m3u8;;;Lettore nativo
+wt354-ne-tele-sahel;Télé Sahel;Niger;NE;;Francese;general;hls;Sì;Sì;free;https://mediaserver1.castpin.com/hls/telesahel/index.m3u8;;;Lettore nativo
+wt353-ng-chosen-tv-english;Chosen TV English;Nigeria;NG;;Inglese;faith;hls;Sì;Sì;free;https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_024/Stream/playlist.m3u8;;;Diretta nel lettore nativo.
+world_ng_b0ed010d2a379f;Fortis TV;Nigeria;NG;Africa;Inglese;general;hls;No;Sì;free;https://stream.fortistv.com/hls/fortis-news/index.m3u8;;;Diretta HLS pubblica · fortistv.com
+wt353-ng-galaxy-tv;Galaxy TV;Nigeria;NG;;Inglese;news;hls;Sì;Sì;free;https://www.galaxytvonline.com/hls/flip/master.m3u8;;;Diretta nel lettore nativo.
+world_ng_e3f2335dcc309d;LN247;Nigeria;NG;Africa;Inglese;news;hls;No;Sì;free;https://vcpout-lw-wdc-01-sp.ceflixcdn.com/ln247/stream6/playlist.m3u8;;;Diretta HLS pubblica · ln247.news
+wt353-ng-loveworld-arabic;LoveWorld Arabic;Nigeria;NG;;Arabo;faith;hls;Sì;Sì;free;https://go5lm6a6dawb-hls-live.5centscdn.com/lwarabic/53132d996b4263ec0d7b602292c46eaf.sdp/playlist.m3u8;;;Diretta nel lettore nativo.
+world_no_86fa3aff8351fd;Canal Motor;Norvegia;NO;Europa;Inglese;entertainment;hls;No;Sì;free;https://digicom.hls.iptvdc.com/canalmotor/index.m3u8;;;Diretta HLS pubblica · canalmotor.me
+no-stortinget;Stortinget – Aula;Norvegia;NO;;Norvegese;government;hls;Sì;Sì;Non indicato;https://httpcache1.dna.contentdelivery.net/90415-cachemn1/stortinget_n/stortingssalen_web/playlist_dvr_timeshift-0-43200.m3u8;;;
+no-tvmodum;TV Modum;Norvegia;NO;;Norvegese;general;hls;Sì;Sì;Non indicato;https://cdn012.panaccess.com/5677_streams/Titan_TVMODUM/index.m3u8;;;
+nz-firstlight;Firstlight;Nuova Zelanda;NZ;;Inglese;faith;hls;Sì;Sì;free;https://uni01rtmp.tulix.tv/firstlight/firstlight.smil/playlist.m3u8;;;Emittente cristiana neozelandese con documentari, interviste e programmi religiosi. Canale lineare 24 ore.
+world_nz_30dada06a91383;Kordia TV;Nuova Zelanda;NZ;Oceania;Inglese;general;hls;No;Sì;free;https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8;;;Diretta HLS pubblica · kordia.co.nz
+nz-parliament;Parliament TV;Nuova Zelanda;NZ;;Inglese;government;hls;Sì;Sì;free;https://ptvlive.kordia.net.nz/out/v1/daf20b9a9ec5449dadd734e50ce52b74/index.m3u8;;;"Televisione del Parlamento neozelandese. Sedute e programmazione istituzionale; interpretazione in inglese disponibile per gli interventi in maori."
+world_om_78f2ba49eb1269;Oman TV;Oman;OM;Asia;Arabo;general;hls;No;Sì;free;https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8;;;Diretta HLS pubblica · part.gov.om
+world_om_a19ae2498ac928;Oman TV Cultural;Oman;OM;Asia;Arabo;culture;hls;No;Sì;free;https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8;;;Diretta HLS pubblica · part.gov.om
+world_om_c2ea8472177e42;Oman TV Mubashir;Oman;OM;Asia;Arabo;news;hls;No;Sì;free;https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8;;;Diretta HLS pubblica · part.gov.om
+world_nl_012dac1225ebf4;BEATTV;Paesi Bassi;NL;Europa;Olandese;music;hls;No;Sì;free;https://tv.beatfm.nl/live.m3u8;;;Diretta HLS pubblica · beatfm.nl
+world_nl_912446ae6a2c91;INTRAVEL;Paesi Bassi;NL;Europa;Inglese;culture;hls;No;Sì;free;https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8;;;Diretta HLS pubblica · in.tv
+world_nl_3036cbc1b6eda1;Qmusic;Paesi Bassi;NL;Europa;Olandese;music;hls;No;Sì;free;https://stream.qmusic.nl/qmusic/videohls.m3u8;;;Diretta HLS pubblica · qmusic.nl
+world_nl_442b693478713a;RTV Drenthe;Paesi Bassi;NL;Europa;Olandese;general;hls;No;Sì;free;https://cdn.rtvdrenthe.nl/live/rtvdrenthe/tv/index.m3u8;;;Diretta HLS pubblica · rtvdrenthe.nl
+wt353-nl-rtv-noord;RTV Noord;Paesi Bassi;NL;;Olandese;regional;hls;Sì;Sì;free;https://media.rtvnoord.nl/live/rtvnoord/tv/index.m3u8;;;Diretta nel lettore nativo.
+world_nl_fad8046db4662f;Streekstad Central;Paesi Bassi;NL;Europa;Olandese;general;hls;No;Sì;free;https://videostreams.streekstadcentraal.nl/hls/streekstad_alkmaar/streekstad_alkmaar.m3u8;;;Diretta HLS pubblica · streekstadcentraal.nl
+nl-tvrain;TV Rain · Дождь;Paesi Bassi;NL;Europa;Russo;news;hls;Sì;Sì;free;https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8;;"Flusso trovato nella homepage ufficiale; 12 fotogrammi decodificati";Diretta nel lettore nativo.
+world_pk_d6fe49fdd2e67f;Discover Pakistan;Pakistan;PK;Asia;Urdu;culture;hls;No;Sì;free;https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8;;;Diretta HLS pubblica · discoverpakistan.tv
+pk-dunya;Dunya News;Pakistan;PK;;Urdu;news;hls;Sì;Sì;free;https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8;;;Diretta nel lettore nativo.
+world_pk_dcc34042d8e522;Jeremiah TV;Pakistan;PK;Asia;Urdu;general;hls;No;Sì;free;https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8;;;Diretta HLS pubblica · jeremiahtelevision.com
+world_pk_d1b12d8b94389f;M News;Pakistan;PK;Asia;Urdu;news;hls;No;Sì;free;https://cdn.rabta.stream/M-News/index.m3u8;;;Diretta HLS pubblica · mnews.pk
+world_pk_504aa095d0cdcb;Praise TV;Pakistan;PK;Asia;Inglese;general;hls;No;Sì;free;https://livecdn.live247stream.com/praise/tv/playlist.m3u8;;;Diretta HLS pubblica · praisetvpakistan.tv
+wt355-pa-hosanna-vision;Hosanna Visión;Panama;PA;;Spagnolo;faith;hls;Sì;Sì;free;https://1206618505.rsc.cdn77.org/LS-ATL-59020-1/index.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_pa_aae710e4deb792;Mas23 TV;Panama;PA;Nord America;Spagnolo;music;hls;No;Sì;free;https://movil.ejeserver.com/live/mas23tv.m3u8;;;Diretta HLS pubblica · mas23tv.com
+wt355-pg-nbc-tv;NBC TV;Papua Nuova Guinea;PG;;Inglese;general;hls;Sì;Sì;free;https://205444.global.ssl.fastly.net/64ee8a084b935f9f8a6f8825/live_ab333a6093bc11eeb89fbd81423485b7/index.fmp4.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_py_e008a30dbc9960;A24 Paraguay;Paraguay;PY;Sud America;Spagnolo;news;hls;No;Sì;free;https://a24-live.argosworkspace.com/a24/index.m3u8;;;Diretta HLS pubblica · a24.com.py
+world_py_b5688a53052bf0;AGR FM TV;Paraguay;PY;Sud America;Spagnolo;general;hls;No;Sì;free;https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8;;;Diretta HLS pubblica · agrfmtv.com.py
+world_py_68093fb2d524c4;Canal 5 TV Max;Paraguay;PY;Sud America;Spagnolo;general;hls;No;Sì;free;https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8;;;Diretta HLS pubblica · tvmaxsa.com.py
+wt353-py-canal-guapa;Canal Guapa;Paraguay;PY;;Spagnolo;entertainment;hls;Sì;Sì;free;https://guapa-live.argosworkspace.com/guapa/index.m3u8;;;Diretta nel lettore nativo.
+world_py_0ed79101dca239;Farra Play;Paraguay;PY;Sud America;Spagnolo;music;hls;No;Sì;free;https://stream.farra.com.py/live/farra_low.m3u8;;;Diretta HLS pubblica · farra.com.py
+paraguaytv;Paraguay TV;Paraguay;PY;Sud America;Spagnolo;general;hls;Sì;Sì;free;https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8;publisher-native-decoded-3.3;;Diretta nel lettore nativo.
+world_py_ca40a570e6e931;Productiva TV;Paraguay;PY;Sud America;Spagnolo;culture;hls;No;Sì;free;https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion;;;Diretta HLS pubblica · productiva.tv
+wt353-pe-arpegio-tv;Arpegio TV;Perù;PE;;Spagnolo;general;hls;Sì;Sì;free;https://vdo.oyotunserver.com/arpegio/video.m3u8;;;Diretta nel lettore nativo.
+wt353-pe-casma-tv;Casma TV;Perù;PE;;Spagnolo;general;hls;Sì;Sì;free;https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8;;;Diretta nel lettore nativo.
+world_pe_5e59e0e84fc579;Cultura 24;Perù;PE;Sud America;Spagnolo;culture;hls;No;Sì;free;https://www.opencaster.com/resources/hls_stream/cultura24.m3u8;;;Diretta HLS pubblica · cultura24.tv
+world_pe_bf7ce722b00473;ECO Television;Perù;PE;Sud America;Spagnolo;general;hls;No;Sì;free;https://stream.ecoperu.tv/ECOTV/tracks-v1a1/mono.m3u8;;;Diretta HLS pubblica · ecoperu.tv
+wt353-pe-genios-tv;Genios TV;Perù;PE;;Spagnolo;general;hls;Sì;Sì;free;https://sc3.wasidata.com/Genios2_1902/video.m3u8;;;Diretta nel lettore nativo.
+wt353-pe-huacho-peru-tv;Huacho Peru TV;Perù;PE;;Spagnolo;general;hls;Sì;Sì;free;https://tv.huachotv.com/stream.m3u8;;;Diretta nel lettore nativo.
+pe-latina-tv;Latina Televisión;Perù;PE;;Spagnolo;general;hls;Sì;Sì;free;https://origin.dpsgo.com/ssai/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8;;;Diretta nel lettore nativo.
+world_pe_db14def245a6e5;Milenial TV;Perù;PE;Sud America;Spagnolo;general;hls;No;Sì;free;https://www.milenial.news/salida/milenial.m3u8;;;Diretta HLS pubblica · milenial.news
+wt353-pe-onda-digital;ONDA DIGITAL;Perù;PE;;Spagnolo;general;hls;Sì;Sì;free;https://tv.ondadigital.pe/ondadigital/index.m3u8;;;Diretta nel lettore nativo.
+wt353-pe-trivu;Trivu;Perù;PE;;Spagnolo;general;hls;Sì;Sì;free;https://stream2.trivutv.com/memfs/1bc8358a-665e-4bc1-a580-e4fcb54b5103.m3u8;;;Diretta nel lettore nativo.
+wt353-pl-biaogardzka-telewizja-kablowa;Białogardzka Telewizja Kablowa;Polonia;PL;;Polacco;entertainment;hls;Sì;Sì;free;https://bsmbialogard.pl/live/index.m3u8;;;Diretta nel lettore nativo.
+world_pl_dd42726fffef62;Radiowa Czworka;Polonia;PL;Europa;Polacco;entertainment;hls;No;Sì;free;https://stream14.polskieradio.pl/pr4_video/video_pr4.stream/playlist.m3u8;;;Diretta HLS pubblica · polskieradio.pl
+wt353-pl-telewizja-biznesowa;Telewizja Biznesowa;Polonia;PL;;Polacco;economy;hls;Sì;Sì;free;https://s-pl-01.mediatool.tv/playout/tbpl-abr/index.m3u8;;;Diretta nel lettore nativo.
+world_pt_e08d7a039a9076;FUEL TV;Portogallo;PT;Europa;Inglese;sports;hls;No;Sì;free;https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8;;;Diretta HLS pubblica · fuel.tv
+pt-kuriakos;Kuriakos TV;Portogallo;PT;;Portoghese;faith;hls;Sì;Sì;Non indicato;https://w1.manasat.com:443/ktv/smil:ktv.smil/playlist.m3u8;;;
+pt-onfm-tv;ON FM · Studio live;Portogallo;PT;Europa;Portoghese;music;hls;Sì;Sì;free;https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8;;"URL dall’embed ufficiale; 12 fotogrammi decodificati";Studio radiofonico in video
+pt-sicnoticias-vertical;SIC Notícias · Vertical;Portogallo;PT;;Portoghese;news;hls;Sì;Sì;Non indicato;https://popup.live.impresa.pt/out/v1/3cc2998191024d369a901e9b4f56621b/sicnot_vertical.m3u8;;;
+pt-tvmana1;TV Maná 1;Portogallo;PT;Europa;Portoghese;faith;hls;Sì;Sì;free;https://w1.manasat.com/tvmana-1/smil:tvmana-1.smil/playlist.m3u8;;"URL homepage ufficiale; 12 fotogrammi decodificati";Canale religioso e culturale
+pt-tvmana2;TV Maná 2;Portogallo;PT;Europa;Portoghese;faith;hls;Sì;Sì;free;https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/playlist.m3u8;;"URL homepage ufficiale; 12 fotogrammi decodificati";Canale religioso e culturale
+pt-waytv1;Way TV 1;Portogallo;PT;Europa;Portoghese;faith;hls;Sì;Sì;free;https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8;;"URL dal player ufficiale; 12 fotogrammi decodificati";Canale di fede e cultura
+pt-waytv2;Way TV 2;Portogallo;PT;Europa;Portoghese;faith;hls;Sì;Sì;free;https://wayonecloud.b-cdn.net/waytv/waytv2/playlist.m3u8;;"URL dal player ufficiale; 12 fotogrammi decodificati";Canale di fede e cultura
+world_pr_a0b18735e45979;Boricua TV;Portorico;PR;Nord America;Spagnolo;general;hls;No;Sì;free;https://2-fss-2.streamhoster.com/pl_138/amlst:201284-1347630/playlist.m3u8;;;Diretta HLS pubblica · boricuatv.net
+world_pr_69401bf1f3ea88;DeFiance Media;Portorico;PR;Nord America;Inglese;economy;hls;No;Sì;free;https://amg01529-defiancetv-defiancemedia-glewed-tre8x.amagi.tv/playlist.m3u8;;;Diretta HLS pubblica · defiance.media
+world_pr_038cadc3f587ad;La-X;Portorico;PR;Nord America;Spagnolo;music;hls;No;Sì;free;https://stream.eleden.com/livelax/ngrp:livelax_all/playlist.m3u8;;;Diretta HLS pubblica · lax.fm
+world_pr_d3c85b08e3e6d6;Radio Isla TV;Portorico;PR;Nord America;Spagnolo;news;hls;No;Sì;free;https://panel2.videocontentstreaming.com/live/4fd37e086394ac7e11a87acbc55e8f91.m3u8;;;Diretta HLS pubblica · radioisla.tv
+world_pr_10675a681e22b4;TeleOnce;Portorico;PR;Nord America;Spagnolo;general;hls;No;Sì;free;https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8;;;Diretta HLS pubblica · teleonce.com
+world_qa_e5338fbfc05afb;Al Araby TV;Qatar;QA;Asia;Arabo;news;hls;No;Sì;free;https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8;;;Diretta HLS pubblica · alaraby.com
+world_qa_f44b7038e76dd6;Al Araby TV 2;Qatar;QA;Asia;Arabo;news;hls;No;Sì;free;https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8;;;Diretta HLS pubblica · alaraby.com
+world_qa_4e3aabda75e58e;Al Jazeera;Qatar;QA;Asia;Arabo;news;hls;No;Sì;free;https://live-hls-apps-aja-v3-fa.getaj.net/AJA/index.m3u8;;;Diretta HLS pubblica · aljazeera.net
+ajaar;Al Jazeera Arabic;Qatar;QA;Asia;Arabo;news;hls;Sì;Sì;free;https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8;manifest+video-segment;;Diretta in arabo della rete Al Jazeera.
+ajdoc;Al Jazeera Documentary;Qatar;QA;Asia;Arabo;culture;hls;Sì;Sì;free;https://live-hls-web-ajd-ll-bp.thehlive.com/AJD/index.m3u8;manifest+video-segment;;Documentari e reportage in arabo.
+ajm;Al Jazeera Mubasher;Qatar;QA;Asia;Arabo;news;hls;Sì;Sì;free;https://live-hls-web-ajm-ll-bp.thehlive.com/AJM/index.m3u8;manifest+video-segment;;Diretta araba di eventi e notizie.
+ajnow;Al Jazeera Now;Qatar;QA;Asia;Arabo;news;hls;Sì;Sì;free;https://live-hls-web-aja2-ll-gcp.thehlive.com/AJA2/index.m3u8;manifest+video-segment;;Diretta araba Now.
+world_gb_9d3021c7c2cbbe;Afghanistan International;Regno Unito;GB;Europa;Pashto;news;hls;No;Sì;free;https://hls.afintl.com/hls/stream.m3u8;;;Diretta HLS pubblica · afintl.com
+world_gb_72d609e1c45f47;BBC Arabic;Regno Unito;GB;Europa;Arabo;news;hls;No;Sì;free;https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/mobile_wifi_main_hd_abr_v2.m3u8;;;Diretta HLS pubblica · bbc.com
+wt354-gb-gb-news;GB News;Regno Unito;GB;;Inglese;news;hls;Sì;Sì;free;https://live-gbnews.simplestreamcdn.com/s3/gbnews_subs/index.m3u8;;;Lettore nativo
+world_gb_4c39b9df894037;iHypnosis TV;Regno Unito;GB;Europa;Inglese;entertainment;hls;No;Sì;free;https://tv.ihypnosis.org.uk/live/index.m3u8;;;Diretta HLS pubblica · ihypnosis.org.uk
+world_gb_d617432cc00e38;IraneFarda TV;Regno Unito;GB;Europa;Persiano;news;hls;No;Sì;free;https://iranefardalive.com/stream/live.m3u8;;;Diretta HLS pubblica · iranefardalive.com
+wt353-gb-latest-tv;Latest TV;Regno Unito;GB;;Inglese;general;hls;Sì;Sì;free;https://5a0e89631aa14.streamlock.net/live/LatestTelevision/playlist.m3u8;;;Diretta nel lettore nativo.
+world_gb_c643a14f074e98;Master Chefs Academy TV;Regno Unito;GB;Europa;Arabo;education;hls;No;Sì;free;https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8;;;Diretta HLS pubblica · platform-iuoamc.uk
+wt353-gb-noor-tv;Noor TV;Regno Unito;GB;;Urdu;faith;hls;Sì;Sì;free;https://sscsott.com/srt/noortvuk/index.m3u8;;;Diretta nel lettore nativo.
+wt355-cd-evi-tv;EVI TV;Repubblica Democratica del Congo;CD;;Francese;entertainment;hls;Sì;Sì;free;https://mistserver.evi-tv.com/hls/evi_tv_live/index.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_do_aa4af853646add;Bonches Latinos TV;Repubblica Dominicana;DO;Nord America;Spagnolo;entertainment;hls;No;Sì;free;https://5790d294af2dc.streamlock.net/latinostv/latinostv/playlist.m3u8;;;Diretta HLS pubblica · boncheslatinos.com
+world_do_f9651ef250d1c7;OEPM TV;Repubblica Dominicana;DO;Nord America;Spagnolo;culture;hls;No;Sì;free;https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8;;;Diretta HLS pubblica · proinversiontv.com
+rtvd;RTVD · Canal 4;Repubblica Dominicana;DO;Nord America;Spagnolo;general;hls;Sì;Sì;free;https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8;manifest+decoded-video-frames;;H.264 640×360
+world_do_05c76eed999320;Telenews TV;Repubblica Dominicana;DO;Nord America;Spagnolo;news;hls;No;Sì;free;https://stream1.28tv.online/TeleNewsCanal40/index.m3u8;;;Diretta HLS pubblica · vivalivetv.com
+ro-agrotv;Agro TV;Romania;RO;;Romeno;economy;hls;Sì;Sì;free;https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8;;;Diretta nel lettore nativo.
+wt353-ro-angelus-tv;Angelus TV;Romania;RO;;Rumeno;faith;hls;Sì;Sì;free;https://video.angelustv.ro/hls/angelustv.m3u8;;;Diretta nel lettore nativo.
+world_ro_547fe918c35640;Antena Monden;Romania;RO;Europa;Rumeno;entertainment;hls;No;Sì;free;https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8;;;Diretta HLS pubblica · antenaplay.ro
+wt353-ro-banat-tv;Banat TV;Romania;RO;;Rumeno;general;hls;Sì;Sì;free;https://www.btv.ro/hls/banat-tv.m3u8;;;Diretta nel lettore nativo.
+world_ro_baa84bbae2e908;Comedy Play;Romania;RO;Europa;Rumeno;entertainment;hls;No;Sì;free;https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8;;;Diretta HLS pubblica · antenaplay.ro
+wt353-ro-dotto-tv;Dotto TV;Romania;RO;;Rumeno;news;hls;Sì;Sì;free;https://live.dottotv.ro/index.m3u8;;;Diretta nel lettore nativo.
+wt353-ro-emi-tv;EMI TV;Romania;RO;;Rumeno;music;hls;Sì;Sì;free;https://astra.emitv.ro/hls/emi/index.m3u8;;;Diretta nel lettore nativo.
+wt353-ro-impact-tv-dance;Impact TV Dance;Romania;RO;;Rumeno;music;hls;Sì;Sì;free;https://online.tvimpact.live/hls/dancetv.m3u8;;;Diretta nel lettore nativo.
+wt353-ro-impact-tv-manele;Impact TV Manele;Romania;RO;;Rumeno;music;hls;Sì;Sì;free;https://online.tvimpact.live/hls/impact_tv.m3u8;;;Diretta nel lettore nativo.
+wt353-ro-intermedia-tv;Intermedia TV;Romania;RO;;Rumeno;general;hls;Sì;Sì;free;https://live.intermediatv.ro/ram/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-ro-sens-tv;Sens TV;Romania;RO;;Rumeno;general;hls;Sì;Sì;free;https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8;;;Diretta nel lettore nativo.
+wt353-ro-smart-tv;Smart TV;Romania;RO;;Rumeno;general;hls;Sì;Sì;free;https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-ro-tele7abc-hd;Tele7ABC HD;Romania;RO;;Rumeno;general;hls;Sì;Sì;free;https://live.tele7abc.ro/hls/stream/index.m3u8;;;Diretta nel lettore nativo.
+wt353-ro-tele7music;Tele7music;Romania;RO;;Rumeno;music;hls;Sì;Sì;free;https://live.tele7music.ro/hls/stream/index.m3u8;;;Diretta nel lettore nativo.
+world_rw_a74ae70df845f0;Isibo TV;Ruanda;RW;Africa;Kinyarwanda;general;hls;No;Sì;free;https://5c46fa289c89f.streamlock.net/pub2live/myStream/playlist.m3u8;;;Diretta HLS pubblica · isibomedia.com
+rw-rwanda-tv;Rwanda TV · RBA;Ruanda;RW;;Kinyarwanda;general;hls;Sì;Sì;free;https://5c46fa289c89f.streamlock.net/rtv25/rtv/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-rw-tv1;TV1;Ruanda;RW;;Inglese;general;hls;Sì;Sì;free;https://live.tv1.rw/index.m3u8;;;Diretta nel lettore nativo.
+wt353-ru-3abn-russia;3ABN Russia;Russia;RU;;Russo;faith;hls;Sì;Sì;free;https://hls.tv.3angels.ru/stream.m3u8;;;Diretta nel lettore nativo.
+wt353-ru-govorit-moskva;Govorit Moskva;Russia;RU;;Russo;news;hls;Sì;Sì;free;https://video.govoritmoskva.ru/rufm/index.m3u8;;;Diretta nel lettore nativo.
+wt353-ru-istoki;Istoki;Russia;RU;;Russo;general;hls;Sì;Sì;free;https://istoki.tv/live/stream1/playlist.m3u8;;;Diretta nel lettore nativo.
+world_ru_9f6dcacbaf7661;NTV Law;Russia;RU;Europa;Russo;general;hls;No;Sì;free;https://cdn.ntv.ru/th_pravo/playlist.m3u8;;;Diretta HLS pubblica · ntv.ru
+world_ru_9bb3538fd30698;NTV-Hit;Russia;RU;Europa;Russo;entertainment;hls;No;Sì;free;https://cdn.ntv.ru/th_hit/playlist.m3u8;;;Diretta HLS pubblica · ntv.ru
+wt353-ru-rbk-tv;RBK-TV;Russia;RU;;Russo;economy;hls;Sì;Sì;free;https://online-video.rbc.ru/spb/rbctv_spb.m3u8;;;Diretta nel lettore nativo.
+wt353-ru-univer-tv;Univer TV;Russia;RU;;Russo;general;hls;Sì;Sì;free;https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-ru-ru;Астрахань.Ru Спорт;Russia;RU;;Russo;sports;hls;Sì;Sì;free;https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8;;;Diretta nel lettore nativo.
+ru-maidan;Майдан TV;Russia;RU;;Tataro;music;hls;Sì;Sì;Non indicato;https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8;;;
+ru-tnvplaneta;ТНВ Планета;Russia;RU;;Russo;regional;hls;Sì;Sì;Non indicato;https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8;;;
+ru-tnv;ТНВ Татарстан;Russia;RU;;Russo;regional;hls;Sì;Sì;Non indicato;https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8;;;
+world_eh_7752e117fa1c64;RASD TV;Sahara Occidentale;EH;Africa;Arabo;general;hls;No;Sì;free;https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8;;;Diretta HLS pubblica · rasd.tv
+wt355-kn-ziz-tv;ZIZ TV;Saint Kitts e Nevis;KN;;Inglese;general;hls;Sì;Sì;free;https://media.slactech.com:1936/ZIZDirect/ZIZDirect/playlist.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_lc_2ebb4c3e1ca417;Caribbean Hot 7 TV;Saint Lucia;LC;Nord America;Inglese;general;hls;No;Sì;free;https://vids1.intacs.com/caribbeanhot7tv/ch7-1.stream/playlist.m3u8;;;Diretta HLS pubblica · caribbeanhottv.com
+wt355-lc-dbs-television;DBS Television;Saint Lucia;LC;;Inglese;general;hls;Sì;Sì;free;https://stream.dbstvstlucia.com/hls/dbstv_main.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_sn_5c0f123c85261f;GMS TV;Senegal;SN;Africa;Francese;general;hls;No;Sì;free;https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8;;;Diretta HLS pubblica · gms.sn
+wt353-sn-louga-tv;Louga TV;Senegal;SN;;Francese;general;hls;Sì;Sì;free;https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8;;;Diretta nel lettore nativo.
+world_rs_14e7c390fa027e;Kurir TV;Serbia;RS;Europa;Serbo;news;hls;No;Sì;free;https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8;;;Diretta HLS pubblica · kurir.rs
+wt353-rs-novosadska-tv;Novosadska TV;Serbia;RS;;Serbo;general;hls;Sì;Sì;free;https://live.novosadska.tv/hls/mystream.m3u8;;;Diretta nel lettore nativo.
+world_rs_0da8404b64e86a;Radio Hit FM TV;Serbia;RS;Europa;Serbo;music;hls;No;Sì;free;https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8;;;Diretta HLS pubblica · hitfm.rs
+world_rs_3cca98b4977656;Radio Karolina TV;Serbia;RS;Europa;Serbo;music;hls;No;Sì;free;https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8;;;Diretta HLS pubblica · karolina.rs
+world_rs_8c19bccccc7c7a;TDI Radio TV;Serbia;RS;Europa;Serbo;music;hls;No;Sì;free;https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8;;;Diretta HLS pubblica · tdiradio.com
+world_sg_1fe24762612dbb;CNA Originals;Singapore;SG;Asia;Inglese;culture;hls;No;Sì;free;https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8;;;Diretta HLS pubblica · channelnewsasia.com
+world_sg_d84df9e632a128;ZooMoo;Singapore;SG;Asia;Inglese;kids;hls;No;Sì;free;https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01553-blueantmediaasi-zoomoonz-samsungnz/playlist.m3u8;;;Diretta HLS pubblica · zoomoo.tv
+world_sy_8aa88d11a52170;Syria TV;Siria;SY;Asia;Arabo;news;hls;No;Sì;free;https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8;;;Diretta HLS pubblica · syria.tv
+world_sy_d811ac5f2817d9;Welat TV;Siria;SY;Asia;Arabo;news;hls;No;Sì;free;https://stream.badinan.xyz/welat/tv/playlist.m3u8;;;Diretta HLS pubblica · welattv.net
+world_sk_52f1dcc59d7fdc;MTR;Slovacchia;SK;Europa;Slovacco;general;hls;No;Sì;free;https://cdnsk003.panaccess.com/local/Ruzomberok/index.m3u8;;;Diretta HLS pubblica · mtr.sk
+wt353-sk-televizia-mocenok;Televizia Mocenok;Slovacchia;SK;;Slovacco;general;hls;Sì;Sì;free;https://5ca49f2417d90.streamlock.net/mocenok/livestream/playlist.m3u8;;;Diretta nel lettore nativo.
+world_sk_72456a26ef1c71;Turbo TV;Slovacchia;SK;Europa;Slovacco;general;hls;No;Sì;free;https://dash3.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8;;;Diretta HLS pubblica · detskyfest.sk
+world_sk_d4f500a1178e5f;TV Central;Slovacchia;SK;Europa;Slovacco;general;hls;No;Sì;free;https://arenasportslovakia.ddns.net/hls/cetv2.m3u8;;;Diretta HLS pubblica · cetv.sk
+world_sk_89f249f1ab83e6;TV Panorama;Slovacchia;SK;Europa;Slovacco;general;hls;No;Sì;free;https://public.live.rebit.tv/live/20750f0b-e12d-4915-a4c3-47c5db9ccbf6/main.m3u8;;;Diretta HLS pubblica · panoramapro.sk
+world_sk_e92767547a9224;TVT;Slovacchia;SK;Europa;Slovacco;general;hls;No;Sì;free;https://5ca49f2417d90.streamlock.net/live/turzovka/playlist.m3u8;;;Diretta HLS pubblica · tvt.sk
+world_si_04adeba78c8004;TV SLO 1;Slovenia;SI;Europa;Sloveno;general;hls;No;Sì;free;https://dash2.antik.sk/live/test_slo1_tizen/playlist.m3u8;;;Diretta HLS pubblica · rtvslo.si
+si-veseljak-golica;TV Veseljak Golica;Slovenia;SI;;Sloveno;music;hls;Sì;Sì;free;https://radio.serv.si/VeseljakGolicaTV/tracks-v1a1/mono.m3u8;;;Diretta nel lettore nativo.
+world_es_04e017e9da9e45;24 Horas;Spagna;ES;Europa;Spagnolo;news;hls;No;Sì;free;https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8;;;Diretta HLS pubblica · rtve.es
+wt353-es-24-horas-canarias;24 Horas Canarias;Spagna;ES;;Spagnolo;news;hls;Sì;Sì;free;https://ztnr.rtve.es/ztnr/5473142.m3u8;;;Diretta nel lettore nativo.
+wt353-es-24-horas-catalunya;24 Horas Catalunya;Spagna;ES;;Catalano;news;hls;Sì;Sì;free;https://ztnr.rtve.es/ztnr/4952053.m3u8;;;Diretta nel lettore nativo.
+es-3catinfo;3CatInfo · Televisione;Spagna;ES;;Catalano;news;hls;Sì;Sì;Non indicato;https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8;;;
+es-alcarria;Alcarria TV;Spagna;ES;Europa;Spagnolo;regional;hls;Sì;Sì;free;https://cls.alcarria.tv/alcarriatv/livestream/playlist.m3u8;publisher-native-decoded-3.3;;Diretta nel lettore nativo.
+wt353-es-atlantico-television;Atlántico Televisión;Spagna;ES;;Spagnolo;news;hls;Sì;Sì;free;https://live.atlanticotelevision.com/hls/hi/index.m3u8;;;Diretta nel lettore nativo.
+wt353-es-el-toro-tv;El Toro TV;Spagna;ES;;Spagnolo;general;hls;Sì;Sì;free;https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8;;;Diretta nel lettore nativo.
+wt353-es-goierri-irrati-telebista;Goierri Irrati Telebista;Spagna;ES;;Basco;general;hls;Sì;Sì;free;https://streaming.gitb.eus/hls/z.m3u8;;;Diretta nel lettore nativo.
+wt353-es-huelva-tv;Huelva TV;Spagna;ES;;Spagnolo;general;hls;Sì;Sì;free;https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8;;;Diretta nel lettore nativo.
+es-interalmeria;Interalmería TV;Spagna;ES;Europa;Spagnolo;regional;hls;Sì;Sì;free;https://interalmeria.tv/directo/live.m3u8;publisher-native-decoded-3.3;;Diretta nel lettore nativo.
+wt353-es-la-2-canarias;La 2 Canarias;Spagna;ES;;Spagnolo;general;hls;Sì;Sì;free;https://ztnr.rtve.es/ztnr/5468585.m3u8;;;Diretta nel lettore nativo.
+world_es_5992eb66444bff;La 2 Catalunya;Spagna;ES;Europa;Catalano;general;hls;No;Sì;free;https://ztnr.rtve.es/ztnr/3987218.m3u8;;;Diretta HLS pubblica · rtve.es
+wt353-es-mijas-3-40tv;Mijas 3.40TV;Spagna;ES;;Spagnolo;general;hls;Sì;Sì;free;https://streaming004.gestec-video.com/hls/MIJAS.m3u8;;;Diretta nel lettore nativo.
+wt353-es-ocionews-tv;OcioNews TV;Spagna;ES;;Spagnolo;general;hls;Sì;Sì;free;https://stream.ocionews.com/ocionews/index.m3u8;;;Diretta nel lettore nativo.
+wt353-es-oizmendi-telebista;Oizmendi Telebista;Spagna;ES;;Spagnolo;culture;hls;Sì;Sì;free;https://zuzenean.oizmendi.eus/hls/z.m3u8;;;Diretta nel lettore nativo.
+wt353-es-onda-algeciras;Onda Algeciras;Spagna;ES;;Spagnolo;general;hls;Sì;Sì;free;https://cloudtv.provideo.es/live/algecirastv-livestream.m3u8;;;Diretta nel lettore nativo.
+world_es_e3cb4a14dab2a8;RNE para todos;Spagna;ES;Europa;Spagnolo;general;hls;No;Sì;free;https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8;;;Diretta HLS pubblica · rtve.es
+wt353-es-tbn-espana;TBN Espana;Spagna;ES;;Spagnolo;faith;hls;Sì;Sì;free;https://edge.xn--tbnespaa-j3a.es/LiveApp/streams/tbnlive.m3u8;;;Diretta nel lettore nativo.
+wt353-es-tele-elx;Tele Elx;Spagna;ES;;Spagnolo;general;hls;Sì;Sì;free;https://tvdirecto.teleelx.es/stream/teleelx.m3u8;;;Diretta nel lettore nativo.
+es-rtvc;Televisión Canaria;Spagna;ES;;Spagnolo;general;hls;Sì;Sì;Non indicato;https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8;;;
+wt353-es-tuya-la-janda-television;Tuya La Janda Television;Spagna;ES;;Spagnolo;general;hls;Sì;Sì;free;https://nimble.tuyapro.es/app/tv/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-es-tv-almassora;TV Almassora;Spagna;ES;;Catalano;general;hls;Sì;Sì;free;https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8;;;Diretta nel lettore nativo.
+es-tv3cat;TV3CAT;Spagna;ES;;Catalano;general;hls;Sì;Sì;Non indicato;https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/master.m3u8;;;
+lk-rupavahini;Rupavahini;Sri Lanka;LK;Asia;Singalese;general;hls;Sì;Sì;free;https://rpn.tulixcdn.com/slrclive/slrc/slrclive/index.m3u8;publisher-native-decoded-3.3;;Canale generalista della televisione pubblica dello Sri Lanka
+world_lk_e138e737fd4ffa;Talent TV;Sri Lanka;LK;Asia;Inglese;sports;hls;No;Sì;free;https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8;;;Diretta HLS pubblica · talenttv.lk
+wt353-us-30a-the-beach-show;30A The Beach Show;Stati Uniti;US;;Inglese;general;hls;Sì;Sì;free;https://30a-tv.com/beachy.m3u8;;;Diretta nel lettore nativo.
+us-cbs-48h;48 Hours;Stati Uniti;US;;Inglese;culture;hls;Sì;Sì;Non indicato;https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8;;;
+wt353-us-amu-tv;Amu TV;Stati Uniti;US;;Prd;news;hls;Sì;Sì;free;https://jmc-live.ercdn.net/amutv/amutv.m3u8;;;Diretta nel lettore nativo.
+world_us_da82968ba4990d;Atlas;Stati Uniti;US;Nord America;Inglese;culture;hls;No;Sì;free;https://cdn.whiplash.cc/whiplash-atlas/index.m3u8;;;Diretta HLS pubblica · whiplash.cc
+world_us_18ada74b4683a1;Bloomberg Originals;Stati Uniti;US;Nord America;Inglese;culture;hls;No;Sì;free;https://bloomberg.com/media-manifest/streams/qt.m3u8;;;Diretta HLS pubblica · bloomberg.com
+bloombergtv;Bloomberg TV US;Stati Uniti;US;Nord America;Inglese;economy;hls;Sì;Sì;free;https://www.bloomberg.com/media-manifest/streams/us.m3u8;manifest+video-segment;;Diretta USA: finanza e mercati.
+cbsnews;CBS News 24/7;Stati Uniti;US;Nord America;Inglese;news;hls;Sì;Sì;free;https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8;manifest+video-segment;;Notizie CBS. Il flusso ufficiale mantiene la pubblicità.
+us-cbs-sanfrancisco;CBS News Bay Area;Stati Uniti;US;;Inglese;news;hls;Sì;Sì;Non indicato;https://baya0f96heg.airspace-cdn.cbsivideo.com/live/manifest.m3u8;;;
+us-cbs-boston;CBS News Boston;Stati Uniti;US;;Inglese;news;hls;Sì;Sì;Non indicato;https://dai.google.com/linear/hls/event/dHA193vxQ_WqZNVoC-W5MA/master.m3u8;;;
+us-cbs-chicago;CBS News Chicago;Stati Uniti;US;;Inglese;news;hls;Sì;Sì;Non indicato;https://chicad94bd07.airspace-cdn.cbsivideo.com/live/manifest.m3u8;;;
+us-cbs-colorado;CBS News Colorado;Stati Uniti;US;;Inglese;news;hls;Sì;Sì;Non indicato;https://colorf2fd001.airspace-cdn.cbsivideo.com/index.m3u8;;;
+us-cbs-detroit;CBS News Detroit;Stati Uniti;US;;Inglese;news;hls;Sì;Sì;Non indicato;https://detro3a34841.airspace-cdn.cbsivideo.com/live/manifest.m3u8;;;
+us-cbs-losangeles;CBS News Los Angeles;Stati Uniti;US;;Inglese;news;hls;Sì;Sì;Non indicato;https://losandd87138.airspace-cdn.cbsivideo.com/live/manifest.m3u8;;;
+us-cbs-minnesota;CBS News Minnesota;Stati Uniti;US;;Inglese;news;hls;Sì;Sì;Non indicato;https://minne3h5cdh7.airspace-cdn.cbsivideo.com/live/manifest.m3u8;;;
+us-cbs-newyork;CBS News New York;Stati Uniti;US;;Inglese;news;hls;Sì;Sì;Non indicato;https://newyo9h67ea3.airspace-cdn.cbsivideo.com/live/manifest.m3u8;;;
+us-cbs-philadelphia;CBS News Philadelphia;Stati Uniti;US;;Inglese;news;hls;Sì;Sì;Non indicato;https://dai.google.com/linear/hls/event/R2Kw0uvnQIW7fUmOseurzA/master.m3u8;;;
+us-cbs-pittsburgh;CBS News Pittsburgh;Stati Uniti;US;;Inglese;news;hls;Sì;Sì;Non indicato;https://dai.google.com/linear/hls/event/mir-uZYjTu6-8JLMHBTKhQ/master.m3u8;;;
+us-cbs-texas;CBS News Texas (Dallas–Fort Worth);Stati Uniti;US;;Inglese;news;hls;Sì;Sì;Non indicato;https://texas50816cg.airspace-cdn.cbsivideo.com/live/manifest.m3u8;;;
+wt353-us-cheddar-news;Cheddar News;Stati Uniti;US;;Inglese;news;hls;Sì;Sì;free;https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-us-detroit-channel-10;Detroit Channel 10;Stati Uniti;US;;Inglese;government;hls;Sì;Sì;free;https://reflect-detroit-vod.cablecast.tv/live-2/live/stream-6/live.m3u8;;;Diretta nel lettore nativo.
+wt353-us-detroit-channel-21;Detroit Channel 21;Stati Uniti;US;;Inglese;general;hls;Sì;Sì;free;https://reflect-detroit-vod.cablecast.tv/live-9/live/stream-4/live.m3u8;;;Diretta nel lettore nativo.
+wt353-us-detroit-channel-22;Detroit Channel 22;Stati Uniti;US;;Inglese;education;hls;Sì;Sì;free;https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8;;;Diretta nel lettore nativo.
+wt353-us-detroit-channel-68;Detroit Channel 68;Stati Uniti;US;;Inglese;general;hls;Sì;Sì;free;https://reflect-detroit-vod.cablecast.tv/live-10/live/stream-5/live.m3u8;;;Diretta nel lettore nativo.
+wt353-us-ganj-e-hozour-tv;Ganj e Hozour TV;Stati Uniti;US;;Persiano;general;hls;Sì;Sì;free;https://media.parvizshahbazi.com/ganjehozour/Main_tv/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-us-kiio-ld-10-4;KIIO-LD 10.4;Stati Uniti;US;;Armeno;culture;hls;Sì;Sì;free;https://streamer1.connectto.com/AABC_WEB_1201/index.m3u8;;;Diretta nel lettore nativo.
+wt353-us-lindell-tv;Lindell TV;Stati Uniti;US;;Inglese;news;hls;Sì;Sì;free;https://stream.vocl.com/hls/lindelltv/index.m3u8;;;Diretta nel lettore nativo.
+wt353-us-maria-vision-usa;Maria Vision USA;Stati Uniti;US;;Inglese;faith;hls;Sì;Sì;free;https://1601580044.rsc.cdn77.org/live/_jcn_/amls:PALMIAMI/playlist.m3u8;;;Diretta nel lettore nativo.
+us-cbs-mixible;Mixible;Stati Uniti;US;;Inglese;entertainment;hls;Sì;Sì;Non indicato;https://dai.google.com/linear/hls/event/xrVrJYTmTfitfXBQfeZByQ/master.m3u8;;;
+wt353-us-muslim-network-tv;Muslim Network TV;Stati Uniti;US;;Inglese;faith;hls;Sì;Sì;free;https://afghantv.app/hls2/muslimnetwork/index.m3u8;;;Diretta nel lettore nativo.
+wt353-us-orange-government-access-tv;Orange Government Access TV;Stati Uniti;US;;Inglese;government;hls;Sì;Sì;free;https://livestream.telvue.com/ogat1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-us-palm-beaches-tv;Palm Beaches TV;Stati Uniti;US;;Inglese;culture;hls;Sì;Sì;free;https://live.feed.thepalmbeaches.tv/index.m3u8;;;Diretta nel lettore nativo.
+wt353-us-pbs;PBS;Stati Uniti;US;;Inglese;education;hls;Sì;Sì;free;https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8;;;Diretta nel lettore nativo.
+wt353-us-pbs-kids;PBS Kids;Stati Uniti;US;;Inglese;education;hls;Sì;Sì;free;https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8;;;Diretta nel lettore nativo.
+wt353-us-rahe-nejat-tv;Rahe Nejat TV;Stati Uniti;US;;Persiano;faith;hls;Sì;Sì;free;https://hls.rahenejat.live/hls/stream.m3u8;;;Diretta nel lettore nativo.
+wt353-us-rctv3;RCTV3;Stati Uniti;US;;Inglese;general;hls;Sì;Sì;free;https://vod.cityofrc.us/live-6/live/stream-1/live.m3u8;;;Diretta nel lettore nativo.
+wt353-us-sound-view-community-media;Sound View Community Media;Stati Uniti;US;;Inglese;general;hls;Sì;Sì;free;https://livestream.telvue.com/soundviewcmt2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-us-wox-tv;WOX TV;Stati Uniti;US;;Spagnolo;music;hls;Sì;Sì;free;https://www.woxtv.net/senal/woxtv.m3u8;;;Diretta nel lettore nativo.
+wt355-za-boktv-studio-live;BokTV · Studio live;Sudafrica;ZA;;Afrikaans;music;hls;Sì;Sì;free;https://livestream2.bokradio.co.za/hls/Bok5c.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_za_948e6cafed67ad;Cape Town TV;Sudafrica;ZA;Africa;Inglese;general;hls;No;Sì;free;https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8;;;Diretta HLS pubblica · capetowntv.org
+world_za_a0089de97554e0;LN24SA;Sudafrica;ZA;Africa;Inglese;news;hls;No;Sì;free;https://cdnstack.internetmultimediaonline.org/ln24/ln24.stream/playlist.m3u8;;;Diretta HLS pubblica · ln24sa.com
+world_za_69c34dc989c3b3;WildEarth;Sudafrica;ZA;Africa;Inglese;culture;hls;No;Sì;free;https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8;;;Diretta HLS pubblica · wildearth.tv
+wt353-sd-alzarga-tv;Alzarga TV;Sudan;SD;;Arabo;news;hls;Sì;Sì;free;https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8;;;Diretta nel lettore nativo.
+world_sd_6d716b7e0f409c;Dabanga TV;Sudan;SD;Africa;Arabo;news;hls;No;Sì;free;https://hls.dabangasudan.org/hls/stream.m3u8;;;Diretta HLS pubblica · dabangasudan.org
+wt354-sr-trishul-broadcasting-network;Trishul Broadcasting Network;Suriname;SR;;Olandese;culture;hls;Sì;Sì;free;https://live.suricloud.com/hls/tbntv/index.m3u8;;;Lettore nativo
+world_se_c73bf764b29bf6;ATG Live;Svezia;SE;Europa;Svedese;sports;hls;No;Sì;free;https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8;;;Diretta HLS pubblica · atg.se
+world_se_42c5ec8ecce41a;Di TV;Svezia;SE;Europa;Svedese;news;hls;No;Sì;free;https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx4/playlist.m3u8;;;Diretta HLS pubblica · di.se
+world_se_8ccccf5c7dffd6;Komala TV;Svezia;SE;Europa;Curdo;culture;hls;No;Sì;free;https://komhls.wns.live/hls/stream.m3u8;;;Diretta HLS pubblica · tvkomala.com
+se-sundskanalen;Sundskanalen;Svezia;SE;;Svedese;culture;hls;Sì;Sì;Non indicato;https://stream.sundskanalen.se/live/view/index.m3u8;;;
+world_ch_e368468d9855da;Carac 2;Svizzera;CH;Europa;Francese;entertainment;hls;No;Sì;free;https://onefmhd.vedge.infomaniak.com/livecast/ik:onefmhd/manifest.m3u8;;;Diretta HLS pubblica · carac.tv
+wt353-ch-die-neue-zeit-tv;Die Neue Zeit TV;Svizzera;CH;;Tedesco;faith;hls;Sì;Sì;free;https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-ch-max-tv;Max TV;Svizzera;CH;;Francese;general;hls;Sì;Sì;free;https://cdn.katapy.io/cache/stream/katapytv/dieu/playlist.m3u8;;;Diretta nel lettore nativo.
+world_ch_112dff9e79e9a6;WaterBear;Svizzera;CH;Europa;Inglese;culture;hls;No;Sì;free;https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8;;;Diretta HLS pubblica · waterbear.com
+world_ch_856a745d2d2f89;wedotv Big Stories;Svizzera;CH;Europa;Inglese;culture;hls;No;Sì;free;https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8;;;Diretta HLS pubblica · wedotv.com
+wt353-tw-supreme-master-tv;Supreme Master TV;Taiwan;TW;;Inglese;general;hls;Sì;Sì;free;https://lbs-us1.suprememastertv.com/720p.m3u8;;;Diretta nel lettore nativo.
+world_ps_fdf8f8cb488575;Falastini TV;Territori Palestinesi;PS;Asia;Arabo;music;hls;No;Sì;free;https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8;;;Diretta HLS pubblica · falastini.tv
+world_ps_e7d74c60a46bd7;Qudsuna TV;Territori Palestinesi;PS;Asia;Arabo;general;hls;No;Sì;free;https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8;;;Diretta HLS pubblica · qudsunatv.com
+world_th_6467ed2943eca1;13 Siam Thai;Thailandia;TH;Asia;Thailandese;news;hls;No;Sì;free;https://live.x2.co.th/live/13livetv-th.m3u8;;;Diretta HLS pubblica · 13livetv.com
+th-dltv1;DLTV 1;Thailandia;TH;;Tailandese;education;hls;Sì;Sì;free;https://cdn-live.dltv.ac.th/dltv01.m3u8;;;Diretta nel lettore nativo.
+wt353-th-halal-tv;Halal TV;Thailandia;TH;;Thailandese;general;hls;Sì;Sì;free;https://vdo.plathong.net/Halaltv/Halaltv/playlist.m3u8;;;Diretta nel lettore nativo.
+wt353-th-stou-channel;STOU Channel;Thailandia;TH;;Thailandese;general;hls;Sì;Sì;free;https://stream1.stou.ac.th/live/stou_720p/playlist.m3u8;;;Diretta nel lettore nativo.
+thaipbs;Thai PBS;Thailandia;TH;Asia;Thailandese;education;hls;Sì;Sì;free;https://thaipbs-mcx0wm.cdn.byteark.com/vtt-live/playlist.m3u8;manifest+video-segment;;Diretta della TV pubblica thailandese.
+wt353-th-top-news;Top News;Thailandia;TH;;Thailandese;news;hls;Sì;Sì;free;https://live.topnews.co.th/hls/topnews_a_720.m3u8;;;Diretta nel lettore nativo.
+wt353-tg-nw-economie;NW Economie;Togo;TG;;Francese;economy;hls;Sì;Sì;free;https://hls.newworldtv.com/nw-economie/video/live.m3u8;;;Diretta nel lettore nativo.
+wt353-tg-nw-info;NW Info;Togo;TG;;Francese;news;hls;Sì;Sì;free;https://hls.newworldtv.com/nw-info/video/live.m3u8;;;Diretta nel lettore nativo.
+world_tg_40ff182f26e5ef;NW Info 2;Togo;TG;Africa;Inglese;news;hls;No;Sì;free;https://hls.newworldtv.com/nw-info-2/video/live.m3u8;;;Diretta HLS pubblica · newworldtv.com
+wt353-tg-nw-magazine;NW Magazine;Togo;TG;;Francese;entertainment;hls;Sì;Sì;free;https://hls.newworldtv.com/nw-magazine/video/live.m3u8;;;Diretta nel lettore nativo.
+wt355-tt-bizz-tv;Bizz TV;Trinidad e Tobago;TT;;Inglese;news;hls;Sì;Sì;free;https://stream.bizzmedia.biz/bizz_tv/index.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_tt_55da5dcdcf7b09;Scorch TV;Trinidad e Tobago;TT;Nord America;Inglese;music;hls;No;Sì;free;https://w6oy7x7jlxrg-hls-live.5centscdn.com/MandETV/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8;;;Diretta HLS pubblica · scorchtv.com
+tn-watania-1;Al Wataniya 1 · الوطنية;Tunisia;TN;;Arabo;general;hls;Sì;Sì;free;https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR;;;Diretta nel lettore nativo.
+tn-watania-2;Al Wataniya 2 · الوطنية;Tunisia;TN;;Arabo;general;hls;Sì;Sì;free;https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR;;;Diretta nel lettore nativo.
+world_tn_f4dc4e14c7c161;El Watania 1;Tunisia;TN;Africa;Arabo;general;hls;No;Sì;free;https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8;;;Diretta HLS pubblica · watania1.tn
+world_tn_0be2d55048137b;Elyssa TV;Tunisia;TN;Africa;Arabo;news;hls;No;Sì;free;https://tv.elyssatv.com/live/master.m3u8;;;Diretta HLS pubblica · elyssatv.com
+wt353-tr-almahriah-tv;Almahriah TV;Turchia;TR;;Arabo;news;hls;Sì;Sì;free;https://starmenajo.com/hls/almahriah/index.m3u8;;;Diretta nel lettore nativo.
+world_tr_3a7dc91cc5977e;Cine 1;Turchia;TR;Asia;Turco;general;hls;No;Sì;free;https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8;;;Diretta HLS pubblica · cine1.com.tr
+wt353-tr-ilke-tv;Ilke TV;Turchia;TR;;Turco;general;hls;Sì;Sì;free;https://stream.ilketv.com.tr/hls/ilkecanli.m3u8;;;Diretta nel lettore nativo.
+wt353-tr-kayi-tv;Kayi TV;Turchia;TR;;Turco;general;hls;Sì;Sì;free;https://mediaserver1.castpin.com/hls/kayitv/index.m3u8;;;Diretta nel lettore nativo.
+world_tr_8fde12bf4e2b40;Power Dance;Turchia;TR;Asia;Turco;music;hls;No;Sì;free;https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8;;;Diretta HLS pubblica · powerapp.com.tr
+world_tr_34fedf91065430;Power TV;Turchia;TR;Asia;Turco;general;hls;No;Sì;free;https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8;;;Diretta HLS pubblica · powerapp.com.tr
+world_tr_6df43480e058d0;PowerTurk Akustik;Turchia;TR;Asia;Turco;music;hls;No;Sì;free;https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8;;;Diretta HLS pubblica · powerapp.com.tr
+world_tr_88c27dac8ed9dc;PowerTurk Slow;Turchia;TR;Asia;Turco;music;hls;No;Sì;free;https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8;;;Diretta HLS pubblica · powerapp.com.tr
+wt353-tr-sercem-tv;Sercem TV;Turchia;TR;;Turco;faith;hls;Sì;Sì;free;https://canli.sercemtv.com.tr/hls/0/stream.m3u8;;;Diretta nel lettore nativo.
+trtarabi;TRT Arabi;Turchia;TR;Asia;Arabo;news;hls;Sì;Sì;free;https://tv-trtarabi.medya.trt.com.tr/master.m3u8;manifest+video-segment;;Canale TRT in lingua araba.
+trthaber;TRT Haber;Turchia;TR;Asia;Turco;news;hls;Sì;Sì;free;https://tv-trthaber.medya.trt.com.tr/master.m3u8;manifest+video-segment;;Canale di informazione della TV pubblica turca, in turco.
+trtworld;TRT World;Turchia;TR;Asia;Inglese;news;hls;Sì;Sì;free;https://tv-trtworld.medya.trt.com.tr/master.m3u8;manifest+video-segment;;Notiziario internazionale in inglese della TV pubblica turca.
+wt353-tr-tv-42;TV 42;Turchia;TR;;Turco;general;hls;Sì;Sì;free;https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8;;;Diretta nel lettore nativo.
+wt353-tr-zarok-tv;Zarok TV;Turchia;TR;;Curdo;general;hls;Sì;Sì;free;https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8;;;Diretta nel lettore nativo.
+tm-altyn-asyr;Altyn Asyr;Turkmenistan;TM;;Turkmeno;general;hls;Sì;Sì;free;https://alpha.tv.online.tm/hls/ch001.m3u8;;;Diretta nel lettore nativo.
+tm-miras;Miras;Turkmenistan;TM;;Turkmeno;culture;hls;Sì;Sì;free;https://alpha.tv.online.tm/hls/ch003.m3u8;;;Diretta nel lettore nativo.
+tm-turkmenistan;Türkmenistan;Turkmenistan;TM;;Turkmeno;general;hls;Sì;Sì;free;https://alpha.tv.online.tm/hls/ch007.m3u8;;;Diretta nel lettore nativo.
+world_ua_52e86b567736ac;Army TV;Ucraina;UA;Europa;Ucraino;news;hls;No;Sì;free;https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8;;;Diretta HLS pubblica · armyfm.com.ua
+wt353-ua-irt;IRT;Ucraina;UA;;Ucraino;general;hls;Sì;Sì;free;https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8;;;Diretta nel lettore nativo.
+wt353-ua-telekanal-rai;Telekanal RAI;Ucraina;UA;;Ucraino;general;hls;Sì;Sì;free;https://stream.rai.ua/rai/stream.m3u8;;;Diretta nel lettore nativo.
+wt353-ug-bbs-tv;BBS TV;Uganda;UG;;Ganda;general;hls;Sì;Sì;free;https://bbstv.ug/hls/ch01/index.m3u8;;;Diretta nel lettore nativo.
+world_ug_a005664900c612;Bukedde TV 1;Uganda;UG;Africa;Ganda;general;hls;No;Sì;free;https://stream.hydeinnovations.com/bukedde1flussonic/index.m3u8;;;Diretta HLS pubblica · bukedde.co.ug
+ntvugnative;NTV Uganda · Diretta;Uganda;UG;Africa;Inglese;general;hls;Sì;Sì;free;https://ams-2629.antmedia.cloud/LiveApp/streams/abul2026.m3u8;manifest+decoded-video-frames;;"H.264 1280×720; disponibilità legata alla diretta dell’emittente"
+world_ug_b1a71792fd2fb1;Spark TV;Uganda;UG;Africa;Ganda;entertainment;hls;No;Sì;free;https://ams-2629.antmedia.cloud/LiveApp/streams/spark2026_adaptive.m3u8;;;Diretta HLS pubblica · ntv.co.ug
+world_ug_f4956b1769dd26;Wan Luo TV;Uganda;UG;Africa;Acioli;general;hls;No;Sì;free;https://stream.hydeinnovations.com/luotv-flussonic/index.m3u8;;;Diretta HLS pubblica · newvision.co.ug
+wt353-hu-7-tv;7.TV;Ungheria;HU;;Ungherese;general;hls;Sì;Sì;free;https://stream.y5.hu/stream/stream_bekescsaba/stream.m3u8;;;Diretta nel lettore nativo.
+hu-apostol-tv;Apostol TV;Ungheria;HU;;Ungherese;faith;hls;Sì;Sì;free;https://live.apostoltv.hu/live/playlist.m3u8;;;Diretta nel lettore nativo.
+world_hu_352987550e943b;City TV;Ungheria;HU;Europa;Ungherese;general;hls;No;Sì;free;https://citytv.hu/playlist.m3u8;;;Diretta HLS pubblica · citytv.hu
+wt353-hu-mora-net-tv;Mora-Net TV;Ungheria;HU;;Ungherese;general;hls;Sì;Sì;free;https://stream.moranettv.hu/live/index.m3u8;;;Diretta nel lettore nativo.
+world_hu_2410018ae03aaa;Vasarhelyi Televizio;Ungheria;HU;Europa;Ungherese;general;hls;No;Sì;free;https://stream.vasarhelyitelevizio.hu/stream/stream.m3u8;;;Diretta HLS pubblica · vasarhelyitelevizio.hu
+wt355-uy-canal-mas-uruguay;Canal Más Uruguay;Uruguay;UY;;Spagnolo;faith;hls;Sì;Sì;free;https://canalmasuruguay.com/hls/master-abr.m3u8;;;Flusso diretto dell’emittente. Disponibilità secondo programma e rete.
+world_uy_5e00dfa258322a;Desde El Sur TV;Uruguay;UY;Sud America;Spagnolo;entertainment;hls;No;Sì;free;https://stmv.gmpro.top/surtv/surtv/playlist.m3u8;;;Diretta HLS pubblica · surmultimedios.com
+world_uy_ae7a410e7440c7;La Elegida Television;Uruguay;UY;Sud America;Spagnolo;music;hls;No;Sì;free;https://stmv.gmpro.top/laelegidatv/laelegidatv/playlist.m3u8;;;Diretta HLS pubblica · laelegidafm.com
+world_ve_466039852c5e80;BTA TV;Venezuela;VE;Sud America;Spagnolo;music;hls;No;Sì;free;https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8;;;Diretta HLS pubblica · btatv.tv
+world_ve_33abcddb066fcd;Canal 21 Tachira;Venezuela;VE;Sud America;Spagnolo;general;hls;No;Sì;free;https://stmv2.voxtvhd.com.br/canal21/canal21/playlist.m3u8;;;Diretta HLS pubblica · canal21tachira.com
+world_ve_c0883dbe6a4d5f;Canal I;Venezuela;VE;Sud America;Spagnolo;news;hls;No;Sì;free;https://streaming.canal-i.com/canal-i/live/master.m3u8;;;Diretta HLS pubblica · canal-i.com
+wt353-ve-catatumbo-tv;Catatumbo TV;Venezuela;VE;;Spagnolo;general;hls;Sì;Sì;free;https://cloud.fastchannel.es/manifiest/hls/prog9/catatumbotv.m3u8;;;Diretta nel lettore nativo.
+wt353-ve-plous-tv;Plous TV;Venezuela;VE;;Spagnolo;entertainment;hls;Sì;Sì;free;https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8;;;Diretta nel lettore nativo.
+world_ve_647128857168c6;ShowVen TV;Venezuela;VE;Sud America;Spagnolo;culture;hls;No;Sì;free;https://cdnbarinas.tvzamora.com/showven/index.m3u8;;;Diretta HLS pubblica · corazonllanero.com
+wt353-ve-tam-tv;TAM TV;Venezuela;VE;;Spagnolo;general;hls;Sì;Sì;free;https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8;;;Diretta nel lettore nativo.
+world_ve_759ee03a430251;Telesur;Venezuela;VE;Sud America;Spagnolo;news;hls;No;Sì;free;https://mblesmain01.telesur.ultrabase.net/mbliveMain/480p/playlist.m3u8;;;Diretta HLS pubblica · telesurtv.net
+world_vn_c8240e4f47ce59;Can Tho TV 2;Vietnam;VN;Asia;Vietnamita;education;hls;No;Sì;free;https://live.canthotv.vn/cs2/live.stream/playlist.m3u8;;;Diretta HLS pubblica · haugiangtivi.vn
+vn-cantho;Cần Thơ TV;Vietnam;VN;;Vietnamita;regional;hls;Sì;Sì;free;https://live.canthotv.vn/live/tv/chunklist.m3u8;;;Diretta nel lettore nativo.
+world_vn_37c0911d3eed78;Dong Nai TV 1;Vietnam;VN;Asia;Vietnamita;news;hls;No;Sì;free;https://freem3u.xyz/api/live/play.m3u8?vid=53;;;Diretta HLS pubblica · dnrtv.org.vn
+wt353-vn-qpvn;QPVN;Vietnam;VN;;Vietnamita;general;hls;Sì;Sì;free;https://qpvn.vn/live/qpvn/master.m3u8;;;Diretta nel lettore nativo.
+wt353-ye-al-sahat-tv;Al-Sahat TV;Yemen;YE;;Arabo;faith;hls;Sì;Sì;free;https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8;;;Diretta nel lettore nativo.
